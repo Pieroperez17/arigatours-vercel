@@ -20,11 +20,14 @@ import {
 
 // ── Lectura publica ─────────────────────────────────────────────────────────
 
+/** Tipos validos: las experiencias (talleres, gastronomia...) salen en /experiencias. */
+const TIPOS_TOUR = ['privado', 'gratuito', 'experiencia'];
+
 /** GET /api/tours?idioma=es&tipo=privado&ciudad=kioto */
 export async function listar(req, res, siguiente) {
   try {
     const idioma = normalizarIdioma(req.query.idioma);
-    const tipo = ['privado', 'gratuito'].includes(req.query.tipo) ? req.query.tipo : undefined;
+    const tipo = TIPOS_TOUR.includes(req.query.tipo) ? req.query.tipo : undefined;
     const ciudad = req.query.ciudad ? generarClave(req.query.ciudad) : undefined;
 
     const tours = await Tour.listar({ idioma, tipo, ciudad });
@@ -194,10 +197,12 @@ function prepararDatosTour(req, existente = null) {
   // si no vino, la que ya estaba guardada.
   const espanolVigente = traducciones.es || existente?.traducciones?.es || {};
 
-  const tipoIndicado = ['privado', 'gratuito'].includes(cuerpo.tipo) ? cuerpo.tipo : null;
-  const tipoDeducido = espanolVigente.precio !== undefined
-    ? (esPrecioGratuito(espanolVigente.precio) ? 'gratuito' : 'privado')
-    : (existente?.tipo || 'privado');
+  const tipoIndicado = TIPOS_TOUR.includes(cuerpo.tipo) ? cuerpo.tipo : null;
+  const tipoDeducido = existente?.tipo === 'experiencia'
+    ? 'experiencia'
+    : espanolVigente.precio !== undefined
+      ? (esPrecioGratuito(espanolVigente.precio) ? 'gratuito' : 'privado')
+      : (existente?.tipo || 'privado');
 
   const ordenEnviado = Number(cuerpo.orden);
 

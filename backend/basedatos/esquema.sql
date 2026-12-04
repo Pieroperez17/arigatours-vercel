@@ -30,7 +30,7 @@ CREATE INDEX IF NOT EXISTS idx_usuarios_correo ON usuarios (correo);
 CREATE TABLE IF NOT EXISTS tours (
   id                  VARCHAR(120) PRIMARY KEY,          -- ej: "tour-kamakura"
   ciudad_clave        VARCHAR(80)  NOT NULL,             -- ej: "kamakura" (sin tildes, minusculas)
-  tipo                VARCHAR(30)  NOT NULL DEFAULT 'privado', -- 'privado' | 'gratuito'
+  tipo                VARCHAR(30)  NOT NULL DEFAULT 'privado', -- 'privado' | 'gratuito' | 'experiencia'
   imagen              TEXT         NOT NULL DEFAULT '',  -- portada
   galeria             JSONB        NOT NULL DEFAULT '[]'::jsonb,
   duracion            VARCHAR(120) NOT NULL DEFAULT '',

@@ -127,7 +127,7 @@ export default function GestionTours() {
 
                   <td>
                     <span className={`panel-etiqueta ${tour.tipo}`}>
-                      {tour.tipo === 'gratuito' ? 'Free walking' : 'Privado'}
+                      {{ gratuito: 'Free walking', experiencia: 'Experiencia' }[tour.tipo] || 'Privado'}
                     </span>
                   </td>
 

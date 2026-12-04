@@ -40,7 +40,7 @@ const SELECCION = `
  * Lista los tours.
  * @param {object} opciones
  * @param {string} opciones.idioma      'es' | 'en' | 'ja'
- * @param {string} [opciones.tipo]      'privado' | 'gratuito'
+ * @param {string} [opciones.tipo]      'privado' | 'gratuito' | 'experiencia'
  * @param {string} [opciones.ciudad]    clave de ciudad, ej. 'kioto'
  * @param {boolean} [opciones.soloActivos=true]
  */
@@ -238,7 +238,7 @@ export async function listarCiudades(idioma = IDIOMA_POR_DEFECTO) {
      FROM tours t
      LEFT JOIN tours_traducciones tr   ON tr.tour_id   = t.id AND tr.idioma   = $1
      LEFT JOIN tours_traducciones base ON base.tour_id = t.id AND base.idioma = '${IDIOMA_POR_DEFECTO}'
-     WHERE t.activo = TRUE
+     WHERE t.activo = TRUE AND t.tipo <> 'experiencia'
      GROUP BY t.ciudad_clave
      ORDER BY "nombre" ASC`,
     [idioma]

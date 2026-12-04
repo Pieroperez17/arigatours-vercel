@@ -43,6 +43,7 @@ export default function BarraNavegacion() {
     { destino: '/tours', texto: t.navDestinos },
     { destino: '/tours-privados', texto: t.navToursPrivados },
     { destino: '/free-walking-tours', texto: t.navFreeTours },
+    { destino: '/experiencias', texto: t.navExperiencias },
     { destino: '/quienes-somos', texto: t.navQuienesSomos },
     { destino: '/blogs', texto: t.navBlogs },
     { destino: '/contacto', texto: t.navContacto },

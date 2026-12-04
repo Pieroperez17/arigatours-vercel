@@ -16,7 +16,10 @@ export default function TarjetaTour({ tour, etiqueta, destino, alElegir, selecci
 
   const contenido = (
     <>
-      <img src={tour.galeria?.[0] || tour.imagen} alt="" loading="lazy" draggable="false" />
+      {/* Sin foto todavia (p. ej. una experiencia recien cargada) queda el fondo, sin icono roto. */}
+      {(tour.galeria?.[0] || tour.imagen) && (
+        <img src={tour.galeria?.[0] || tour.imagen} alt="" loading="lazy" draggable="false" />
+      )}
       <span className="tarjeta-velo" aria-hidden="true" />
 
       <div className="tarjeta-texto">

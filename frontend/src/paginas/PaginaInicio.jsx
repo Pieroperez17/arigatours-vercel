@@ -45,7 +45,10 @@ function resumir(html) {
 
 export default function PaginaInicio() {
   const { idioma, t } = usarIdioma();
-  const { tours, cargando, error, recargar } = usarTours(idioma);
+  const { tours: recibidos, cargando, error, recargar } = usarTours(idioma);
+
+  // La portada cuenta tours: las experiencias viven en /experiencias.
+  const tours = useMemo(() => recibidos.filter((tour) => tour.tipo !== 'experiencia'), [recibidos]);
 
   /*
    * Las ciudades salen de los propios tours: cuando se anade uno de una
