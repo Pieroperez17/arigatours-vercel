@@ -3592,3 +3592,118 @@ main.bajo-cabecera { padding-top: 0; }
   color: var(--texto-suave);
 }
 
+
+/* ---------------------------------------------------------------------------
+   Mapa "Arma tu ruta" (MapaRuta.jsx)
+   Japon completo con la ruta que se dibuja sola, la lupa de Kansai y el
+   recuadro de Okinawa. Al terminar, cada ciudad se puede tocar.
+   --------------------------------------------------------------------------- */
+.mapa-ruta-intro { max-width: 600px; margin: 18px auto 0; font-size: 1.05rem; line-height: 1.6; color: var(--texto); }
+.mapa-ruta-cuerpo { display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start; margin-top: 40px; }
+.mapa-ruta-lienzo { flex: 999 1 560px; min-width: 0; }
+.mapa-ruta-marco { background: var(--fondo-rosado); border: 1px solid var(--borde); border-radius: 22px; overflow: hidden; }
+.mapa-ruta-marco svg { display: block; width: 100%; height: auto; font-family: var(--fuente-titulos); }
+
+.mapa-tierra { fill: #fff; stroke: #e8c8c8; stroke-width: 1.2; }
+.mapa-recuadro { fill: var(--fondo-rosado); stroke: #e8c8c8; stroke-width: 1.2; }
+.mapa-lupa-borde { fill: none; stroke: var(--rojo); stroke-width: 1.5; }
+.mapa-lupa-origen { fill: none; stroke: var(--rojo); stroke-width: 1.2; stroke-dasharray: 4 4; }
+.mapa-lupa-titulo { font-family: var(--fuente); font-size: 13px; letter-spacing: .18em; fill: var(--rojo); }
+.mapa-guia { stroke: #d4a5a5; stroke-width: 1; stroke-dasharray: 3 4; }
+.mapa-fuji { fill: #fff; stroke: var(--texto-suave); stroke-width: 1.4; }
+.mapa-fuji-nombre { font-size: 12px; fill: var(--texto-suave); }
+
+.mapa-linea-medida { fill: none; stroke: none; }
+.mapa-linea { fill: none; stroke: var(--rojo); stroke-width: 3; stroke-linecap: round; transition: stroke .4s; }
+.mapa-linea.en-lupa { stroke-width: 4; }
+.mapa-linea.apagada { stroke: #e8c8c8; }
+.mapa-linea-propia { fill: none; stroke: var(--rojo); stroke-width: 3.5; stroke-linecap: round; }
+.mapa-linea-propia.en-lupa { stroke-width: 5; }
+
+.mapa-ciudad { opacity: .3; transition: opacity .6s; }
+.mapa-ciudad.encendida, .mapa-ciudad.pronto { opacity: 1; }
+.mapa-ciudad.activa { cursor: pointer; }
+.mapa-punto { fill: var(--rojo); stroke: #fff; stroke-width: 2; transition: fill .25s; }
+.mapa-ciudad.activa:not(.elegida) .mapa-punto { fill: #fff; stroke: var(--rojo); stroke-width: 2.5; }
+.mapa-ciudad.grupos .mapa-punto { fill: #fff; stroke: var(--rojo); stroke-width: 2.5; }
+.mapa-ciudad.grupos.elegida .mapa-punto { fill: var(--rojo); }
+.mapa-ciudad.pronto .mapa-punto { fill: #fff; stroke: #9a8a8a; stroke-width: 2; stroke-dasharray: 3 2; }
+.mapa-foco { fill: var(--rojo); opacity: .16; }
+.mapa-nombre { font-size: 17px; font-weight: 700; fill: var(--tinta); }
+.mapa-ciudad.pronto .mapa-nombre { fill: var(--texto-suave); }
+
+.mapa-pastilla rect { fill: var(--rosa-claro); }
+.mapa-pastilla text { font-family: var(--fuente); font-size: 11px; letter-spacing: .08em; fill: var(--rojo); }
+.mapa-pastilla.oscura rect { fill: var(--tinta); }
+.mapa-pastilla.oscura text { fill: #fff; }
+
+.mapa-leyenda text { font-family: var(--fuente); font-size: 13px; fill: var(--texto); }
+.mapa-leyenda-tours { fill: var(--rojo); }
+.mapa-leyenda-grupos { fill: #fff; stroke: var(--rojo); stroke-width: 2; }
+.mapa-leyenda-pronto { fill: #fff; stroke: #9a8a8a; stroke-width: 2; stroke-dasharray: 3 2; }
+
+.mapa-tren circle { fill: #fff; stroke: var(--rojo); stroke-width: 3; }
+
+.mapa-ruta-pista { margin: 20px 0 12px; font-size: .9rem; color: var(--texto-suave); }
+.mapa-ruta-chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.mapa-chip {
+  min-height: 44px; padding: 10px 18px; border-radius: 999px; border: 1.5px solid var(--rojo);
+  background: #fff; color: var(--rojo); font: inherit; font-size: .95rem; font-weight: 700; cursor: pointer;
+  transition: background .25s, color .25s, transform .2s var(--curva);
+}
+.mapa-chip small { font-weight: 400; font-size: .8em; }
+.mapa-chip:hover:not(:disabled) { transform: translateY(-2px); }
+.mapa-chip.elegida { background: var(--rojo); color: #fff; }
+.mapa-chip.pronto { border-style: dashed; border-color: #9a8a8a; color: var(--texto-suave); }
+.mapa-chip:disabled { opacity: .5; cursor: default; }
+.mapa-repetir {
+  margin-top: 14px; padding: 8px 0; background: none; border: none; color: var(--rojo);
+  font: inherit; font-size: .9rem; text-decoration: underline; cursor: pointer;
+}
+
+.mapa-ruta-panel {
+  flex: 1 1 300px; max-width: 380px; background: #fff; border: 1px solid var(--borde);
+  border-radius: 22px; padding: 28px; box-shadow: var(--sombra-suave);
+}
+.mapa-ruta-panel h3 { margin: 6px 0 0; font-family: var(--fuente-titulos); font-size: 2rem; color: var(--tinta); }
+.mapa-panel-kanji { margin: 0; font-family: var(--fuente-titulos); font-size: 3.4rem; line-height: 1; color: var(--rosa-sakura); }
+.mapa-panel-cabeza { display: flex; align-items: baseline; gap: 12px; margin-top: 6px; }
+.mapa-panel-cabeza .mapa-panel-kanji { font-size: 2.8rem; }
+.mapa-panel-cuenta, .mapa-panel-nota { margin: 10px 0 0; line-height: 1.6; color: var(--texto); }
+.mapa-progreso { margin-top: 20px; height: 4px; background: var(--rosa-claro); border-radius: 99px; overflow: hidden; }
+.mapa-progreso span { display: block; height: 4px; background: var(--rojo); }
+.mapa-panel-detalle { animation: mapa-aparecer .5s var(--curva) both; }
+.mapa-etiqueta {
+  display: inline-block; margin: 0; padding: 5px 12px; border-radius: 999px; font-size: .75rem;
+  letter-spacing: .08em; text-transform: uppercase; background: var(--rosa-claro); color: var(--rojo);
+}
+.mapa-etiqueta.oscura { background: var(--tinta); color: #fff; }
+.mapa-panel-tours { list-style: none; margin: 16px 0 12px; padding: 0; }
+.mapa-panel-tours li { border-top: 1px solid var(--borde); padding: 12px 0; display: grid; gap: 4px; }
+.mapa-panel-tours a { font-weight: 700; color: var(--tinta); text-decoration: none; }
+.mapa-panel-tours a:hover { color: var(--rojo); }
+.mapa-panel-tours span { font-size: .875rem; color: var(--texto-suave); }
+.mapa-panel-alternar { width: 100%; margin-top: 20px; justify-content: center; }
+.mapa-panel-ruta { margin-top: 24px; padding-top: 20px; border-top: 2px solid var(--rosa-claro); }
+.mapa-panel-ruta-texto { margin: 8px 0 18px; font-family: var(--fuente-titulos); font-size: 1.25rem; line-height: 1.4; color: var(--tinta); }
+.mapa-whatsapp { width: 100%; justify-content: center; background: var(--verde-whatsapp); color: #fff; border-color: var(--verde-whatsapp); }
+.mapa-whatsapp:hover { color: #fff; filter: brightness(.95); }
+@keyframes mapa-aparecer { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+@media (max-width: 860px) {
+  .mapa-ruta-panel { max-width: none; }
+}
+/* En el movil el mapa mide unos 350 px: letras mas grandes, sin kanji ni leyenda
+   (los chips ya dicen que es proximamente y que es solo para grupos). */
+@media (max-width: 640px) {
+  .mapa-ruta-marco { border-radius: 16px; }
+  .mapa-nombre { font-size: 34px; }
+  .mapa-nombre-kanji, .mapa-leyenda, .mapa-fuji-nombre { display: none; }
+  .mapa-lupa-titulo { font-size: 24px; }
+  .mapa-pastilla { transform-box: fill-box; transform-origin: center top; transform: scale(1.7); }
+  .mapa-ruta-panel { padding: 22px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mapa-panel-detalle { animation: none; }
+  .mapa-chip, .mapa-linea, .mapa-ciudad { transition: none; }
+}
