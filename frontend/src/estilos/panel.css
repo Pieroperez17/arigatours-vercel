@@ -181,6 +181,7 @@
 
 .panel-etiqueta.privado { background: #e7f0fd; color: #1b57a8; }
 .panel-etiqueta.gratuito { background: #e8f6ec; color: #1c6b2e; }
+.panel-etiqueta.experiencia { background: #fbeaf3; color: #9b1560; }
 .panel-etiqueta.activo { background: #e8f6ec; color: #1c6b2e; }
 .panel-etiqueta.oculto { background: #f1f1f1; color: #777; }
 .panel-etiqueta.pendiente { background: #fff3cd; color: #8a6100; }

@@ -13,6 +13,7 @@ import { Link } from 'react-router-dom';
 
 import PortadaCine from '../componentes/PortadaCine.jsx';
 import IndiceCiudades from '../componentes/IndiceCiudades.jsx';
+import MapaRuta from '../componentes/MapaRuta.jsx';
 import SeccionResenas from '../componentes/SeccionResenas.jsx';
 import LlamadaFinal from '../componentes/LlamadaFinal.jsx';
 import ConEnfasis from '../componentes/ConEnfasis.jsx';
@@ -44,7 +45,10 @@ function resumir(html) {
 
 export default function PaginaInicio() {
   const { idioma, t } = usarIdioma();
-  const { tours, cargando, error, recargar } = usarTours(idioma);
+  const { tours: recibidos, cargando, error, recargar } = usarTours(idioma);
+
+  // La portada cuenta tours: las experiencias viven en /experiencias.
+  const tours = useMemo(() => recibidos.filter((tour) => tour.tipo !== 'experiencia'), [recibidos]);
 
   /*
    * Las ciudades salen de los propios tours: cuando se anade uno de una
@@ -108,6 +112,8 @@ export default function PaginaInicio() {
           </div>
         </dl>
       </section>
+
+      {ciudades.length > 0 && <MapaRuta ciudades={ciudades} tours={tours} />}
 
       <IndiceCiudades ciudades={ciudades} />
 

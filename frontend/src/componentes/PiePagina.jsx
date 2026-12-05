@@ -47,6 +47,7 @@ export default function PiePagina() {
           <Link to="/tours">{t.navDestinos}</Link>
           <Link to="/tours-privados">{t.navToursPrivados}</Link>
           <Link to="/free-walking-tours">{t.navFreeTours}</Link>
+          <Link to="/experiencias">{t.navExperiencias}</Link>
         </div>
 
         <div>

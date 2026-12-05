@@ -1,0 +1,353 @@
+[
+  {
+    "id": "exp-alquiler-kimono",
+    "ciudad": "kioto",
+    "tematica": "cultura",
+    "duracion": "",
+    "es": { "titulo": "Alquiler de kimono tradicional", "descripcion": "Elige tu kimono, te ayudamos a vestirte y sales a pasear por las calles históricas de Kioto. Hay kimonos estándar, premium, furisode y para niños." },
+    "en": { "titulo": "Traditional kimono rental", "descripcion": "Pick your kimono, get dressed with professional help and stroll through the historic streets of Kyoto. Standard, premium, furisode and children's kimonos available." },
+    "ja": { "titulo": "伝統的な着物レンタル", "descripcion": "お好きな着物を選び、プロの着付けで京都の歴史ある町並みを散策。スタンダード、プレミアム、振袖、子ども用の着物をご用意しています。" }
+  },
+  {
+    "id": "exp-armadura-samurai",
+    "ciudad": "kioto",
+    "tematica": "cultura",
+    "duracion": "",
+    "es": { "titulo": "Vístete con armadura samurái", "descripcion": "Ponte una armadura tradicional japonesa y conviértete en samurái por un rato." },
+    "en": { "titulo": "Dress up in samurai armor", "descripcion": "Put on traditional Japanese armor and become a samurai for a while." },
+    "ja": { "titulo": "甲冑着付け体験", "descripcion": "日本の伝統的な甲冑を身につけて、侍になりきる体験です。" }
+  },
+  {
+    "id": "exp-fotos-kimono",
+    "ciudad": "kioto",
+    "tematica": "cultura",
+    "duracion": "30 / 60 / 90 min",
+    "es": { "titulo": "Sesión de fotos con kimono", "descripcion": "Fotos profesionales con kimono en escenarios tradicionales japoneses. Sesiones de 30, 60 o 90 minutos." },
+    "en": { "titulo": "Kimono photo session", "descripcion": "Professional photos in a kimono against traditional Japanese backdrops. 30, 60 or 90-minute sessions." },
+    "ja": { "titulo": "着物フォトセッション", "descripcion": "着物姿を日本の伝統的な風景の中でプロが撮影します。30分・60分・90分からお選びいただけます。" }
+  },
+  {
+    "id": "exp-sesion-fotos",
+    "ciudad": "kioto",
+    "tematica": "cultura",
+    "duracion": "",
+    "es": { "titulo": "Sesión de fotos profesional", "descripcion": "Un fotógrafo profesional para parejas, familias, viajeros solos o grupos. Disponible en Kioto, Osaka, Nara y Tokio." },
+    "en": { "titulo": "Professional photo session", "descripcion": "A professional photographer for couples, families, solo travelers and groups. Available in Kyoto, Osaka, Nara and Tokyo." },
+    "ja": { "titulo": "プロのフォトセッション", "descripcion": "カップル、ご家族、おひとり様、グループ向けのプロカメラマンによる撮影。京都・大阪・奈良・東京で承ります。" }
+  },
+  {
+    "id": "exp-zen-templo-privado",
+    "ciudad": "kioto",
+    "tematica": "cultura",
+    "duracion": "60 min",
+    "es": { "titulo": "Meditación zen en un templo privado", "descripcion": "Una sesión de meditación tradicional japonesa en un entorno tranquilo, lejos de las multitudes." },
+    "en": { "titulo": "Zen meditation in a private temple", "descripcion": "A traditional Japanese meditation session in a quiet setting, away from the crowds." },
+    "ja": { "titulo": "貸切寺院での座禅体験", "descripcion": "静かな環境で行う、日本の伝統的な座禅体験です。" }
+  },
+  {
+    "id": "exp-zen-monje",
+    "ciudad": "kioto",
+    "tematica": "cultura",
+    "duracion": "",
+    "es": { "titulo": "Meditación zen con un monje budista", "descripcion": "Un monje te acerca a la filosofía zen y te guía en sus prácticas de meditación." },
+    "en": { "titulo": "Zen meditation with a Buddhist monk", "descripcion": "A monk introduces you to Zen philosophy and guides you through its meditation practices." },
+    "ja": { "titulo": "僧侶と行う座禅体験", "descripcion": "僧侶が禅の考え方を紹介し、座禅の作法をご案内します。" }
+  },
+  {
+    "id": "exp-zen-y-te",
+    "ciudad": "kioto",
+    "tematica": "cultura",
+    "duracion": "90 min",
+    "es": { "titulo": "Meditación zen y ceremonia del té", "descripcion": "Meditación y cultura del té japonés en una sola experiencia." },
+    "en": { "titulo": "Zen meditation and tea ceremony", "descripcion": "Meditation and Japanese tea culture in a single experience." },
+    "ja": { "titulo": "座禅と茶道体験", "descripcion": "座禅と日本の茶の文化をひとつにした体験です。" }
+  },
+  {
+    "id": "exp-ceremonia-te",
+    "ciudad": "kioto",
+    "tematica": "cultura",
+    "duracion": "",
+    "es": { "titulo": "Ceremonia tradicional del té", "descripcion": "Descubre los rituales, las costumbres y el significado de la ceremonia japonesa del té." },
+    "en": { "titulo": "Traditional tea ceremony", "descripcion": "Discover the rituals, customs and meaning of the Japanese tea ceremony." },
+    "ja": { "titulo": "伝統的な茶道体験", "descripcion": "茶道の作法としきたり、その意味に触れる体験です。" }
+  },
+  {
+    "id": "exp-taller-matcha",
+    "ciudad": "kioto",
+    "tematica": "cultura",
+    "duracion": "",
+    "es": { "titulo": "Taller de preparación de matcha", "descripcion": "Aprende a preparar con tus manos el té verde japonés, como se hace tradicionalmente." },
+    "en": { "titulo": "Matcha making workshop", "descripcion": "Learn to whisk Japanese green tea by hand, the traditional way." },
+    "ja": { "titulo": "抹茶点て体験", "descripcion": "伝統的な方法で、ご自身の手で抹茶を点てる体験です。" }
+  },
+  {
+    "id": "exp-encuentro-maiko",
+    "ciudad": "kioto",
+    "tematica": "cultura",
+    "duracion": "60 min",
+    "es": { "titulo": "Encuentro con una maiko", "descripcion": "Conversa con una aprendiz de geisha, juega a juegos tradicionales y llévate fotos del momento." },
+    "en": { "titulo": "Meet a maiko", "descripcion": "Chat with an apprentice geisha, play traditional games and take photos together." },
+    "ja": { "titulo": "舞妓さんとのひととき", "descripcion": "舞妓さんとの会話やお座敷遊び、記念撮影をお楽しみいただけます。" }
+  },
+  {
+    "id": "exp-kyudo",
+    "ciudad": "tokio",
+    "tematica": "samurai",
+    "duracion": "60 min",
+    "es": { "titulo": "Kyūdō: tiro con arco japonés", "descripcion": "Aprende y practica el tiro con arco tradicional japonés en Asakusa." },
+    "en": { "titulo": "Kyudo: Japanese archery", "descripcion": "Learn and practice traditional Japanese archery in Asakusa." },
+    "ja": { "titulo": "弓道体験", "descripcion": "浅草で日本の伝統的な弓道を学び、実際に体験していただけます。" }
+  },
+  {
+    "id": "exp-katana",
+    "ciudad": "tokio",
+    "tematica": "samurai",
+    "duracion": "60 min",
+    "es": { "titulo": "Experiencia con katana", "descripcion": "Una introducción al manejo de la espada japonesa y a la cultura samurái, en Asakusa." },
+    "en": { "titulo": "Katana experience", "descripcion": "An introduction to handling the Japanese sword and to samurai culture, in Asakusa." },
+    "ja": { "titulo": "刀の体験", "descripcion": "浅草で日本刀の扱い方と侍の文化に触れる入門体験です。" }
+  },
+  {
+    "id": "exp-samurai-completa",
+    "ciudad": "tokio",
+    "tematica": "samurai",
+    "duracion": "120 min",
+    "es": { "titulo": "Experiencia samurái completa", "descripcion": "Kyūdō y katana en una sola actividad, en Asakusa." },
+    "en": { "titulo": "Full samurai experience", "descripcion": "Kyudo archery and katana in a single activity, in Asakusa." },
+    "ja": { "titulo": "侍フル体験", "descripcion": "浅草で弓道と刀の両方を体験できるプランです。" }
+  },
+  {
+    "id": "exp-dojo-privado",
+    "ciudad": "tokio",
+    "tematica": "samurai",
+    "duracion": "",
+    "es": { "titulo": "Artes marciales privadas en un dōjō", "descripcion": "Un programa a tu medida en un dōjō tradicional, en Tokio u Osaka. Se adapta a grupos." },
+    "en": { "titulo": "Private martial arts in a dojo", "descripcion": "A tailor-made program in a traditional dojo in Tokyo or Osaka. Can be adapted for groups." },
+    "ja": { "titulo": "道場での貸切武道体験", "descripcion": "東京または大阪の伝統的な道場で、ご要望に合わせたプログラムをご用意します。グループにも対応します。" }
+  },
+  {
+    "id": "exp-taller-cuchillos",
+    "ciudad": "osaka",
+    "tematica": "artesania",
+    "duracion": "90 min",
+    "es": { "titulo": "Taller de cuchillos japoneses", "descripcion": "Fabrica tu propio cuchillo y conoce las técnicas artesanales japonesas. En Osaka y Tokio." },
+    "en": { "titulo": "Japanese knife making workshop", "descripcion": "Make your own knife and learn about Japanese craft techniques. In Osaka and Tokyo." },
+    "ja": { "titulo": "包丁づくり体験", "descripcion": "日本の職人技に触れながら、自分だけの包丁をつくります。大阪と東京で開催。" }
+  },
+  {
+    "id": "exp-taller-faroles",
+    "ciudad": "tokio",
+    "tematica": "artesania",
+    "duracion": "90 min",
+    "es": { "titulo": "Taller de faroles japoneses", "descripcion": "Elabora un farol tradicional japonés en Asakusa." },
+    "en": { "titulo": "Japanese lantern workshop", "descripcion": "Make a traditional Japanese lantern in Asakusa." },
+    "ja": { "titulo": "提灯づくり体験", "descripcion": "浅草で伝統的な提灯をつくる体験です。" }
+  },
+  {
+    "id": "exp-taller-bonsai",
+    "ciudad": "osaka",
+    "tematica": "artesania",
+    "duracion": "60 min",
+    "es": { "titulo": "Taller de bonsái", "descripcion": "Una introducción práctica al arte japonés del bonsái." },
+    "en": { "titulo": "Bonsai workshop", "descripcion": "A hands-on introduction to the Japanese art of bonsai." },
+    "ja": { "titulo": "盆栽づくり体験", "descripcion": "日本の盆栽文化に実際に手を動かして触れる入門体験です。" }
+  },
+  {
+    "id": "exp-vaso-estano",
+    "ciudad": "osaka",
+    "tematica": "artesania",
+    "duracion": "60 min",
+    "es": { "titulo": "Taller de vasos de estaño", "descripcion": "Crea tu propio vaso con técnicas artesanales de trabajo con estaño." },
+    "en": { "titulo": "Tin cup workshop", "descripcion": "Craft your own cup using traditional tin-working techniques." },
+    "ja": { "titulo": "錫のタンブラーづくり体験", "descripcion": "錫細工の技法で、自分だけのカップをつくります。" }
+  },
+  {
+    "id": "exp-joyeria-estano",
+    "ciudad": "osaka",
+    "tematica": "artesania",
+    "duracion": "60 min",
+    "es": { "titulo": "Taller de joyería de estaño", "descripcion": "Haz tu propio anillo, collar, pendientes o pulsera de estaño." },
+    "en": { "titulo": "Tin jewelry workshop", "descripcion": "Make your own tin ring, necklace, earrings or bracelet." },
+    "ja": { "titulo": "錫のアクセサリーづくり体験", "descripcion": "錫で指輪、ネックレス、ピアス、ブレスレットをつくります。" }
+  },
+  {
+    "id": "exp-udon",
+    "ciudad": "kioto",
+    "tematica": "gastronomia",
+    "duracion": "",
+    "es": { "titulo": "Experiencia de udon", "descripcion": "Descubre la cocina japonesa a través de los tradicionales fideos udon." },
+    "en": { "titulo": "Udon experience", "descripcion": "Discover Japanese cuisine through traditional udon noodles." },
+    "ja": { "titulo": "うどん体験", "descripcion": "伝統的なうどんを通して日本の食文化に触れる体験です。" }
+  },
+  {
+    "id": "exp-real-osaka",
+    "ciudad": "osaka",
+    "tematica": "gastronomia",
+    "duracion": "120 min",
+    "es": { "titulo": "The Real Osaka", "descripcion": "Un recorrido para descubrir el lado auténtico y local de Osaka." },
+    "en": { "titulo": "The Real Osaka", "descripcion": "A walk to discover the authentic, local side of Osaka." },
+    "ja": { "titulo": "ザ・リアル大阪", "descripcion": "地元ならではの、本当の大阪を知るツアーです。" }
+  },
+  {
+    "id": "exp-whisky-suntory",
+    "ciudad": "osaka",
+    "tematica": "gastronomia",
+    "duracion": "2 h",
+    "es": { "titulo": "Whisky japonés Suntory", "descripcion": "Visita las instalaciones de Suntory y prueba whisky japonés." },
+    "en": { "titulo": "Suntory Japanese whisky", "descripcion": "Visit the Suntory facilities and taste Japanese whisky." },
+    "ja": { "titulo": "サントリー ジャパニーズウイスキー体験", "descripcion": "サントリーの施設を見学し、ジャパニーズウイスキーを味わいます。" }
+  },
+  {
+    "id": "exp-kobe-sake",
+    "ciudad": "kobe",
+    "tematica": "gastronomia",
+    "duracion": "3 h 30 min",
+    "es": { "titulo": "Carne de Kobe y sake japonés", "descripcion": "Un recorrido que une dos de los productos más famosos de la región." },
+    "en": { "titulo": "Kobe beef and Japanese sake", "descripcion": "A tour that brings together two of the region's most famous products." },
+    "ja": { "titulo": "神戸牛と日本酒", "descripcion": "この地域を代表する二つの名産を味わうツアーです。" }
+  },
+  {
+    "id": "exp-granja-wagyu",
+    "ciudad": "kobe",
+    "tematica": "gastronomia",
+    "duracion": "3–4 h",
+    "es": { "titulo": "Visita a una granja de wagyu de Kobe", "descripcion": "Conoce cómo se cría el ganado y cómo se produce la carne de Kobe." },
+    "en": { "titulo": "Kobe wagyu farm visit", "descripcion": "See how the cattle are raised and how Kobe beef is produced." },
+    "ja": { "titulo": "神戸ビーフの牧場見学", "descripcion": "牛の育て方と神戸ビーフができるまでを見学します。" }
+  },
+  {
+    "id": "exp-kobe-a5",
+    "ciudad": "kobe",
+    "tematica": "gastronomia",
+    "duracion": "",
+    "es": { "titulo": "Degustación de carne de Kobe A5", "descripcion": "Una experiencia gastronómica centrada en la carne japonesa de más alta calidad." },
+    "en": { "titulo": "Kobe A5 beef tasting", "descripcion": "A dining experience centered on Japan's highest-grade beef." },
+    "ja": { "titulo": "神戸牛A5の食べ比べ", "descripcion": "最高等級の神戸牛を味わうグルメ体験です。" }
+  },
+  {
+    "id": "exp-museo-kikumasamune",
+    "ciudad": "kobe",
+    "tematica": "gastronomia",
+    "duracion": "",
+    "es": { "titulo": "Museo del sake Kikumasamune", "descripcion": "La historia, la elaboración y la tradición del sake japonés, en Kobe." },
+    "en": { "titulo": "Kikumasamune Sake Museum", "descripcion": "The history, brewing and tradition of Japanese sake, in Kobe." },
+    "ja": { "titulo": "菊正宗酒造記念館", "descripcion": "神戸で日本酒の歴史と造り、その伝統に触れます。" }
+  },
+  {
+    "id": "exp-akashi-awaji",
+    "ciudad": "kobe",
+    "tematica": "naturaleza",
+    "duracion": "9–10 h",
+    "es": { "titulo": "Puente Akashi e isla de Awaji", "descripcion": "Un recorrido panorámico por la costa y los atractivos de la isla de Awaji." },
+    "en": { "titulo": "Akashi Bridge and Awaji Island", "descripcion": "A scenic tour of the coastline and highlights of Awaji Island." },
+    "ja": { "titulo": "明石海峡大橋と淡路島", "descripcion": "海岸の景色と淡路島の見どころをめぐるツアーです。" }
+  },
+  {
+    "id": "exp-nijigen-no-mori",
+    "ciudad": "kobe",
+    "tematica": "anime",
+    "duracion": "9–10 h",
+    "es": { "titulo": "Nijigen no Mori en la isla de Awaji", "descripcion": "Un día en el parque temático de anime, manga y entretenimiento japonés de la isla de Awaji." },
+    "en": { "titulo": "Nijigen no Mori on Awaji Island", "descripcion": "A day at Awaji Island's theme park dedicated to anime, manga and Japanese entertainment." },
+    "ja": { "titulo": "淡路島 ニジゲンノモリ", "descripcion": "アニメ・マンガ・エンターテインメントがテーマの淡路島のテーマパークで過ごす一日です。" }
+  },
+  {
+    "id": "exp-naruto-boruto",
+    "ciudad": "kobe",
+    "tematica": "anime",
+    "duracion": "",
+    "es": { "titulo": "Naruto & Boruto Shinobi-Zato", "descripcion": "Escenarios temáticos, misiones y actividades interactivas en el mundo de Naruto y Boruto." },
+    "en": { "titulo": "Naruto & Boruto Shinobi-Zato", "descripcion": "Themed settings, missions and interactive activities in the world of Naruto and Boruto." },
+    "ja": { "titulo": "NARUTO&BORUTO 忍里", "descripcion": "ナルトとボルトの世界で、テーマの舞台やミッション、体験型アクティビティを楽しめます。" }
+  },
+  {
+    "id": "exp-godzilla",
+    "ciudad": "kobe",
+    "tematica": "anime",
+    "duracion": "",
+    "es": { "titulo": "Godzilla Interception Operation", "descripcion": "Atracciones y escenarios inmersivos inspirados en Godzilla." },
+    "en": { "titulo": "Godzilla Interception Operation", "descripcion": "Immersive attractions and settings inspired by Godzilla." },
+    "ja": { "titulo": "ゴジラ迎撃作戦", "descripcion": "ゴジラをテーマにした没入型のアトラクションです。" }
+  },
+  {
+    "id": "exp-dragon-quest",
+    "ciudad": "kobe",
+    "tematica": "anime",
+    "duracion": "",
+    "es": { "titulo": "Dragon Quest Island", "descripcion": "Una aventura interactiva con exploración y misiones en el universo de Dragon Quest." },
+    "en": { "titulo": "Dragon Quest Island", "descripcion": "An interactive adventure with exploration and quests in the world of Dragon Quest." },
+    "ja": { "titulo": "ドラゴンクエスト アイランド", "descripcion": "ドラゴンクエストの世界を探索し、クエストに挑む体験型アドベンチャーです。" }
+  },
+  {
+    "id": "exp-teamlab",
+    "ciudad": "tokio",
+    "tematica": "parques",
+    "duracion": "",
+    "es": { "titulo": "Arte digital teamLab", "descripcion": "Espacios de arte digital inmersivo que mezclan tecnología, luz e interacción." },
+    "en": { "titulo": "teamLab digital art", "descripcion": "Immersive digital art spaces that blend technology, light and interaction." },
+    "ja": { "titulo": "チームラボ デジタルアート", "descripcion": "テクノロジーと光、インタラクションが融合する没入型デジタルアート空間です。" }
+  },
+  {
+    "id": "exp-tokyo-disneyland",
+    "ciudad": "tokio",
+    "tematica": "parques",
+    "duracion": "",
+    "es": { "titulo": "Tokyo Disneyland a tu medida", "descripcion": "Planificamos tu visita al parque y, si quieres, te acompañamos durante el día." },
+    "en": { "titulo": "Tokyo Disneyland, your way", "descripcion": "We plan your park visit and, if you like, assist you during the day." },
+    "ja": { "titulo": "東京ディズニーランド プラン", "descripcion": "パークでの一日を計画し、ご希望があれば当日もサポートします。" }
+  },
+  {
+    "id": "exp-tokyo-disneysea",
+    "ciudad": "tokio",
+    "tematica": "parques",
+    "duracion": "",
+    "es": { "titulo": "Tokyo DisneySea a tu medida", "descripcion": "Planificamos tu día en el parque marítimo de Disney, con asistencia personalizada." },
+    "en": { "titulo": "Tokyo DisneySea, your way", "descripcion": "We plan your day at Disney's sea-themed park, with personal assistance." },
+    "ja": { "titulo": "東京ディズニーシー プラン", "descripcion": "海がテーマのディズニーパークでの一日を計画し、個別にサポートします。" }
+  },
+  {
+    "id": "exp-universal-japan",
+    "ciudad": "osaka",
+    "tematica": "parques",
+    "duracion": "",
+    "es": { "titulo": "Universal Studios Japan a tu medida", "descripcion": "Una visita personalizada al parque de Osaka, con guía acompañante y asistencia durante el día si lo deseas." },
+    "en": { "titulo": "Universal Studios Japan, your way", "descripcion": "A personalized visit to the Osaka park, with an accompanying guide and assistance during the day if you wish." },
+    "ja": { "titulo": "ユニバーサル・スタジオ・ジャパン プラン", "descripcion": "大阪のパークをご希望に合わせてご案内。同行ガイドや当日のサポートも可能です。" }
+  },
+  {
+    "id": "exp-te-jardin-privado",
+    "ciudad": "kioto",
+    "tematica": "vip",
+    "duracion": "",
+    "es": { "titulo": "Ceremonia del té privada en un jardín japonés", "descripcion": "Una experiencia cultural exclusiva en un entorno tradicional. Bajo solicitud, para grupos de hasta unas 100 personas." },
+    "en": { "titulo": "Private tea ceremony in a Japanese garden", "descripcion": "An exclusive cultural experience in a traditional setting. On request, for groups of up to about 100 people." },
+    "ja": { "titulo": "日本庭園での貸切茶会", "descripcion": "伝統的な空間で行う特別な文化体験です。ご要望に応じて約100名までのグループにも対応します。" }
+  },
+  {
+    "id": "exp-talleres-familias",
+    "ciudad": "kioto",
+    "tematica": "vip",
+    "duracion": "",
+    "es": { "titulo": "Talleres privados para familias", "descripcion": "Actividades culturales adaptadas a los intereses y edades de cada familia." },
+    "en": { "titulo": "Private workshops for families", "descripcion": "Cultural activities tailored to each family's interests and ages." },
+    "ja": { "titulo": "ご家族向け貸切ワークショップ", "descripcion": "ご家族の興味や年齢に合わせた文化体験をご用意します。" }
+  },
+  {
+    "id": "exp-grupos-corporativos",
+    "ciudad": "kioto",
+    "tematica": "vip",
+    "duracion": "",
+    "es": { "titulo": "Experiencias para empresas", "descripcion": "Actividades culturales y artesanales para empresas, viajes de incentivo y grupos organizados." },
+    "en": { "titulo": "Corporate experiences", "descripcion": "Cultural and craft activities for companies, incentive trips and organized groups." },
+    "ja": { "titulo": "企業・団体向け体験", "descripcion": "企業研修、インセンティブ旅行、団体向けの文化・工芸体験を手配します。" }
+  },
+  {
+    "id": "exp-vip",
+    "ciudad": "kioto",
+    "tematica": "vip",
+    "duracion": "",
+    "es": { "titulo": "Experiencias VIP a medida", "descripcion": "Programas personalizados con espacios privados, horarios flexibles y atención exclusiva." },
+    "en": { "titulo": "Tailor-made VIP experiences", "descripcion": "Personalized programs with private spaces, flexible schedules and dedicated service." },
+    "ja": { "titulo": "VIP向けオーダーメイド体験", "descripcion": "貸切空間、柔軟な時間設定、専属対応によるオーダーメイドのプログラムです。" }
+  }
+]

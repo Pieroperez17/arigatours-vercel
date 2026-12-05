@@ -189,6 +189,7 @@ export default function FormularioTour({ tourAEditar, alGuardar, alCancelar }) {
               <option value="">Automático (según el precio)</option>
               <option value="privado">Tour privado</option>
               <option value="gratuito">Free walking tour</option>
+              <option value="experiencia">Experiencia (taller, actividad)</option>
             </select>
           </div>
 

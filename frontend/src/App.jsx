@@ -31,6 +31,7 @@ export default function App() {
         <Route path="/tours" element={<PaginaTours variante="todos" />} />
         <Route path="/tours-privados" element={<PaginaTours variante="privados" />} />
         <Route path="/free-walking-tours" element={<PaginaTours variante="gratuitos" />} />
+        <Route path="/experiencias" element={<PaginaTours variante="experiencias" />} />
 
         <Route path="/blogs" element={<PaginaBlogs />} />
         <Route path="/quienes-somos" element={<PaginaQuienesSomos />} />

@@ -87,6 +87,7 @@ export default function DetalleTour({ tour, fechaConsulta }) {
 
   const imagenes = tour.galeria?.length > 0 ? tour.galeria : [tour.imagen].filter(Boolean);
   const esGratuito = tour.tipo === 'gratuito';
+  const esExperiencia = tour.tipo === 'experiencia';
   const { introduccion, apartados } = partirDescripcion(tour.descripcion);
   const precio = partirPrecio(tour.precio || '');
 
@@ -119,7 +120,7 @@ export default function DetalleTour({ tour, fechaConsulta }) {
   return (
     <article className="ficha">
       <div className="ficha-principal">
-        <div className="entradilla">{tour.ciudad} · {esGratuito ? t.tourGratuito : t.tourPrivado}</div>
+        <div className="entradilla">{tour.ciudad} · {esGratuito ? t.tourGratuito : esExperiencia ? t.tourExperiencia : t.tourPrivado}</div>
         <h2 className="ficha-titulo">{tour.titulo}</h2>
 
         {imagenes.length > 0 && (
@@ -154,13 +155,15 @@ export default function DetalleTour({ tour, fechaConsulta }) {
           {tour.duracion && (
             <div><dt>{t.duracion}</dt><dd>{tour.duracion}</dd></div>
           )}
-          <div><dt>{t.detalleFormato}</dt><dd>{esGratuito ? t.formatoGrupo : t.formatoPrivado}</dd></div>
+          {!esExperiencia && (
+            <div><dt>{t.detalleFormato}</dt><dd>{esGratuito ? t.formatoGrupo : t.formatoPrivado}</dd></div>
+          )}
           <div><dt>{t.idiomaGuia}</dt><dd>{t.idiomaCorto}</dd></div>
         </dl>
 
         {introduccion && (
           <section className="ficha-apartado">
-            <h3>{t.sobreEsteTour}</h3>
+            <h3>{esExperiencia ? t.sobreEstaExperiencia : t.sobreEsteTour}</h3>
             <div className="texto-descripcion" dangerouslySetInnerHTML={{ __html: introduccion }} />
           </section>
         )}
@@ -180,6 +183,8 @@ export default function DetalleTour({ tour, fechaConsulta }) {
           </p>
         </section>
 
+        {/* En una experiencia sin lista de "incluye" el apartado se omite. */}
+        {!(esExperiencia && !tour.incluye?.length && !tour.noIncluye?.length) && (
         <section className="ficha-apartado">
           <h3>{t.queIncluye}</h3>
           <div className="inclusiones">
@@ -200,6 +205,7 @@ export default function DetalleTour({ tour, fechaConsulta }) {
             )}
           </div>
         </section>
+        )}
       </div>
 
       <aside className="ficha-reserva" aria-label={t.reservarWhatsapp}>

@@ -7,6 +7,8 @@
  *   · todos      → /tours
  *   · privados   → /tours-privados
  *   · gratuitos  → /free-walking-tours
+ *   · experiencias → /experiencias (talleres y actividades; la tematica
+ *     hace de categoria). Las experiencias no salen en las otras tres.
  *
  * Entiende tres parametros en la direccion:
  *   · ?ciudad=kioto     → deja marcada esa ciudad en los filtros
@@ -33,16 +35,24 @@ const TIPO_POR_VARIANTE = {
   todos: undefined,
   privados: 'privado',
   gratuitos: 'gratuito',
+  experiencias: 'experiencia',
 };
 
 // El kanji del borde de la portadilla: 旅 viaje, 私 privado, 歩 caminar.
-const KANJI_POR_VARIANTE = { todos: '旅', privados: '私', gratuitos: '歩' };
+const KANJI_POR_VARIANTE = { todos: '旅', privados: '私', gratuitos: '歩', experiencias: '体' };
+const ETIQUETA_TIPO = { gratuito: 'tourGratuito', experiencia: 'tourExperiencia', privado: 'tourPrivado' };
 
 export default function PaginaTours({ variante = 'todos' }) {
   const { idioma, t } = usarIdioma();
   const [parametros, setParametros] = useSearchParams();
 
-  const { tours, cargando, error, recargar } = usarTours(idioma, TIPO_POR_VARIANTE[variante]);
+  const { tours: recibidos, cargando, error, recargar } = usarTours(idioma, TIPO_POR_VARIANTE[variante]);
+
+  // "Todos" son los tours: las experiencias tienen su propia pagina.
+  const tours = useMemo(
+    () => (variante === 'todos' ? recibidos.filter((tour) => tour.tipo !== 'experiencia') : recibidos),
+    [recibidos, variante]
+  );
 
   const [tematicaFiltro, setTematicaFiltro] = useState('todas');
   const [tourElegido, setTourElegido] = useState(null);
@@ -55,6 +65,7 @@ export default function PaginaTours({ variante = 'todos' }) {
     todos: { entradilla: t.navDestinos, titulo: t.destinosTitulo, subtitulo: t.destinosSubtitulo },
     privados: { entradilla: t.navToursPrivados, titulo: t.privadosTitulo, subtitulo: t.privadosSubtitulo },
     gratuitos: { entradilla: t.navFreeTours, titulo: t.freeTitulo, subtitulo: t.freeSubtitulo },
+    experiencias: { entradilla: t.navExperiencias, titulo: t.experienciasTitulo, subtitulo: t.experienciasSubtitulo },
   }[variante];
 
   /*
@@ -188,7 +199,7 @@ export default function PaginaTours({ variante = 'todos' }) {
                     <TarjetaTour
                       key={tour.id}
                       tour={tour}
-                      etiqueta={`${tour.ciudad} · ${tour.tipo === 'gratuito' ? t.tourGratuito : t.tourPrivado}`}
+                      etiqueta={`${tour.ciudad} · ${t[ETIQUETA_TIPO[tour.tipo] || 'tourPrivado']}`}
                       alElegir={elegirTour}
                       seleccionada={tourElegido?.id === tour.id}
                     />
