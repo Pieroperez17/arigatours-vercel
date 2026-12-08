@@ -935,3 +935,41 @@
   font-family: inherit;
   font-size: 0.9rem;
 }
+
+/* ── Momentos (fotos de Quienes somos) ──────────────────────────────────────
+   Reutiliza la rejilla y las fichas de Portadas; solo anade los campos de
+   texto del formulario y la edicion dentro de la ficha. */
+.momentos-campos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: 0.6rem;
+  margin: 0.7rem 0;
+}
+
+.momento-edicion {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: 0.6rem 0.7rem 0.8rem;
+}
+
+.momento-datos {
+  font-size: 0.85rem;
+  line-height: 1.35;
+  min-width: 0;
+}
+
+.momento-posicion {
+  margin-right: 0.35rem;
+  color: var(--texto-suave);
+  font-variant-numeric: tabular-nums;
+}
+
+.momento-datos .panel-etiqueta { margin-left: 0.4rem; }
+
+.panel-boton-icono:disabled { opacity: 0.35; cursor: default; }
+
+.portada-ficha figcaption:has(.momento-datos) {
+  flex-direction: column;
+  align-items: flex-start;
+}

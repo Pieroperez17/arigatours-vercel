@@ -13,6 +13,7 @@
     "sembrar": "node backend/scripts/sembrarDatos.js",
     "sembrar:socios": "node backend/scripts/sembrarSocios.js",
     "sembrar:portadas": "node backend/scripts/sembrarPortadas.js",
+    "sembrar:momentos": "node backend/scripts/sembrarMomentos.js",
     "sembrar:experiencias": "node backend/scripts/sembrarExperiencias.js",
     "preparar": "npm run migrar && npm run sembrar"
   },

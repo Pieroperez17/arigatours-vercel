@@ -143,3 +143,28 @@ CREATE TABLE IF NOT EXISTS portadas (
 );
 
 CREATE INDEX IF NOT EXISTS idx_portadas_activo ON portadas (activo, orden);
+
+
+-- ── Momentos: la tira de fotos de "Quienes somos" ("Con nuestros viajeros") ─
+-- Antes era una lista fija en PaginaQuienesSomos.jsx. Ahora vive aqui para
+-- poder renovar las fotos desde el panel conforme se hacen tours.
+--
+-- Igual que en portadas, "imagen" guarda la ruta publica entera: los
+-- estaticos del repo ("/recursos/...") y las subidas a Vercel Blob
+-- ("https://...") conviven sin distinguirse. La ciudad lleva una columna por
+-- idioma; si falta la de en o ja, la web usa la de es.
+CREATE TABLE IF NOT EXISTS momentos (
+  id          SERIAL PRIMARY KEY,
+  imagen      TEXT        NOT NULL UNIQUE,
+  ciudad_es   TEXT        NOT NULL DEFAULT '',
+  ciudad_en   TEXT        NOT NULL DEFAULT '',
+  ciudad_ja   TEXT        NOT NULL DEFAULT '',
+  lugar       TEXT        NOT NULL DEFAULT '',
+  texto_alt   TEXT        NOT NULL DEFAULT '',
+  encuadre    TEXT        NOT NULL DEFAULT '',
+  orden       INTEGER     NOT NULL DEFAULT 0,
+  activo      BOOLEAN     NOT NULL DEFAULT TRUE,
+  creado_en   TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE INDEX IF NOT EXISTS idx_momentos_activo ON momentos (activo, orden);

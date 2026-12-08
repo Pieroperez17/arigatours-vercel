@@ -152,6 +152,24 @@ export const apiPortadas = {
   eliminar: (id) => peticion(`/portadas/${id}`, { method: 'DELETE' }),
 };
 
+// ── Momentos (tira de fotos de "Quienes somos") ────────────────────────────
+
+export const apiMomentos = {
+  listar: () => peticion('/momentos'),
+
+  listarTodosAdmin: () => peticion('/momentos/admin/todos'),
+
+  crear: (formulario) => peticion('/momentos', { method: 'POST', body: formulario }),
+
+  actualizar: (id, datos) =>
+    peticion(`/momentos/${id}`, { method: 'PATCH', body: JSON.stringify(datos) }),
+
+  mover: (id, direccion) =>
+    peticion(`/momentos/${id}/mover`, { method: 'POST', body: JSON.stringify({ direccion }) }),
+
+  eliminar: (id) => peticion(`/momentos/${id}`, { method: 'DELETE' }),
+};
+
 // ── Autenticacion ──────────────────────────────────────────────────────────
 
 export const apiAutenticacion = {
