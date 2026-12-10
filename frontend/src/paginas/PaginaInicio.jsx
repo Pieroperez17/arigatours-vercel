@@ -14,6 +14,8 @@ import { Link } from 'react-router-dom';
 import PortadaCine from '../componentes/PortadaCine.jsx';
 import IndiceCiudades from '../componentes/IndiceCiudades.jsx';
 import MapaRuta from '../componentes/MapaRuta.jsx';
+import BloqueNosotros from '../componentes/BloqueNosotros.jsx';
+import PreguntasFrecuentes from '../componentes/PreguntasFrecuentes.jsx';
 import SeccionResenas from '../componentes/SeccionResenas.jsx';
 import LlamadaFinal from '../componentes/LlamadaFinal.jsx';
 import ConEnfasis from '../componentes/ConEnfasis.jsx';
@@ -157,10 +159,12 @@ export default function PaginaInicio() {
         )}
       </section>
 
+      <BloqueNosotros />
       <Principios />
       <Recorrido />
       <SeccionResenas resenas={RESENAS} />
       <SeccionDiario />
+      <PreguntasFrecuentes />
       <LlamadaFinal />
     </>
   );
