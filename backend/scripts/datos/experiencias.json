@@ -349,5 +349,41 @@
     "es": { "titulo": "Experiencias VIP a medida", "descripcion": "Programas personalizados con espacios privados, horarios flexibles y atención exclusiva." },
     "en": { "titulo": "Tailor-made VIP experiences", "descripcion": "Personalized programs with private spaces, flexible schedules and dedicated service." },
     "ja": { "titulo": "VIP向けオーダーメイド体験", "descripcion": "貸切空間、柔軟な時間設定、専属対応によるオーダーメイドのプログラムです。" }
+  },
+  {
+    "id": "exp-sakura-sagano-hozugawa",
+    "ciudad": "kioto",
+    "tematica": "sakura",
+    "duracion": "",
+    "es": { "titulo": "Sakura: tren de Sagano y río Hozu", "descripcion": "Solo en temporada de cerezos. Viaja en el tren panorámico de Sagano de Saga a Kameoka y baja en barco por el río Hozu de vuelta a Arashiyama. Guía opcional; almuerzo libre." },
+    "en": { "titulo": "Sakura: Sagano train & Hozu River", "descripcion": "Cherry blossom season only. Ride the Sagano scenic train from Saga to Kameoka, then float down the Hozu River by boat back to Arashiyama. Guide optional; lunch on your own." },
+    "ja": { "titulo": "桜：嵯峨野トロッコ列車と保津川下り", "descripcion": "桜の季節限定。嵯峨野トロッコ列車で嵯峨から亀岡へ向かい、保津川下りの舟で嵐山へ戻ります。ガイドはオプション、昼食は各自となります。" }
+  },
+  {
+    "id": "exp-sakura-after-dark",
+    "ciudad": "kioto",
+    "tematica": "sakura",
+    "duracion": "",
+    "es": { "titulo": "Sakura After Dark: castillo Nijō", "descripcion": "Solo en temporada de cerezos. La iluminación nocturna de los cerezos del castillo Nijō, seguida de una sesión de fotos profesional." },
+    "en": { "titulo": "Sakura After Dark: Nijō Castle", "descripcion": "Cherry blossom season only. Nijō Castle's evening cherry blossom illumination, followed by a professional photo session." },
+    "ja": { "titulo": "夜桜：二条城", "descripcion": "桜の季節限定。二条城の夜桜ライトアップを楽しんだ後、プロのカメラマンによる撮影を行います。" }
+  },
+  {
+    "id": "exp-sakura-yoshino",
+    "ciudad": "nara",
+    "tematica": "sakura",
+    "duracion": "",
+    "es": { "titulo": "Sakura en el monte Yoshino", "descripcion": "Solo en temporada de cerezos. Excursión guiada de día completo desde Osaka hasta los miradores de la montaña de cerezos más famosa de Japón. Después, tiempo libre y regreso por tu cuenta con instrucciones paso a paso en español." },
+    "en": { "titulo": "Sakura on Mount Yoshino", "descripcion": "Cherry blossom season only. A full-day guided trip from Osaka to the viewpoints of Japan's most famous cherry blossom mountain, then free time and an easy return on your own with step-by-step instructions." },
+    "ja": { "titulo": "吉野山の桜", "descripcion": "桜の季節限定。大阪から日本一有名な桜の山・吉野山の展望スポットを巡る一日ガイドツアー。その後は自由時間となり、帰りは詳しい案内に沿ってご自身でお戻りいただけます。" }
+  },
+  {
+    "id": "exp-sakura-miyako-odori-gion",
+    "ciudad": "kioto",
+    "tematica": "sakura",
+    "duracion": "150–180 min",
+    "es": { "titulo": "Miyako Odori + paseo por Gion", "descripcion": "Solo en abril. Disfruta la danza de primavera de Gion por tu cuenta y luego encuéntrate con tu guía para un recorrido de 2,5 a 3 horas por Gion, centrado en la cultura de las geiko y maiko." },
+    "en": { "titulo": "Miyako Odori + Gion walk", "descripcion": "April only. See Gion's spring dance on your own, then meet your guide for a 2.5–3 hour walk through Gion focused on geiko and maiko culture." },
+    "ja": { "titulo": "都をどり＋祇園散策", "descripcion": "4月限定。祇園の春の舞「都をどり」を各自でご鑑賞いただいた後、ガイドと合流して芸妓・舞妓の文化を中心に祇園を2.5〜3時間散策します。" }
   }
 ]

@@ -44,6 +44,7 @@ const CATEGORIAS = {
   anime: { es: 'Anime y cultura pop', en: 'Anime & pop culture', ja: 'アニメ・ポップカルチャー' },
   parques: { es: 'Parques temáticos', en: 'Theme parks', ja: 'テーマパーク' },
   vip: { es: 'Privadas y VIP', en: 'Private & VIP', ja: 'プライベート・VIP' },
+  sakura: { es: 'Temporada de sakura', en: 'Cherry blossom season', ja: '桜シーズン' },
 };
 
 const PRECIO = { es: 'Precio a consultar', en: 'Price on request', ja: '料金はお問い合わせください' };
