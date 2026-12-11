@@ -117,11 +117,21 @@ export default function PaginaBlogs() {
         {!cargando && !error && blogsFiltrados.length > 0 && (
           <div className="revista-rejilla">
             {blogsFiltrados.map((blog, indice) => (
-              <button
+              /*
+               * Enlace real a /blog/<id> (la pagina con el texto en el HTML,
+               * que es la que leen Google y las IA). Al hacer clic aqui se
+               * sigue abriendo la ventana de siempre; con Ctrl o Cmd, o con el
+               * boton central, se abre la pagina propia en otra pestana.
+               */
+              <a
                 key={blog.id}
-                type="button"
+                href={`/blog/${encodeURIComponent(blog.id)}`}
                 className={`articulo-tarjeta revelar${indice === 0 ? ' destacado' : ''}`}
-                onClick={() => abrirArticulo(blog)}
+                onClick={(evento) => {
+                  if (evento.metaKey || evento.ctrlKey || evento.shiftKey || evento.button !== 0) return;
+                  evento.preventDefault();
+                  abrirArticulo(blog);
+                }}
               >
                 <span className="articulo-tarjeta-foto">
                   <img src={blog.imagen} alt="" loading="lazy" />
@@ -135,7 +145,7 @@ export default function PaginaBlogs() {
                     <span className="enlace-flecha">{t.leerArticulo} <IconoFlecha tamano={16} /></span>
                   </span>
                 </span>
-              </button>
+              </a>
             ))}
           </div>
         )}

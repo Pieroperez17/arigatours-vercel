@@ -23,6 +23,7 @@ import { rutaNoEncontrada, manejadorErrores } from './intermedios/manejadorError
 import rutasAutenticacion from './rutas/rutasAutenticacion.js';
 import rutasTours from './rutas/rutasTours.js';
 import rutasBlogs from './rutas/rutasBlogs.js';
+import { paginaArticulo, sitemapBlog } from './controladores/controladorPaginasBlog.js';
 import rutasContacto from './rutas/rutasContacto.js';
 import rutasSocios from './rutas/rutasSocios.js';
 import rutasPortadas from './rutas/rutasPortadas.js';
@@ -87,6 +88,10 @@ aplicacion.use('/api/blogs', rutasBlogs);
 aplicacion.use('/api/contacto', rutasContacto);
 aplicacion.use('/api/socios', rutasSocios);
 aplicacion.use('/api/portadas', rutasPortadas);
+
+// Paginas del blog con el texto en el HTML (vercel.json las reescribe aqui).
+aplicacion.get('/blog/:id', paginaArticulo);
+aplicacion.get('/sitemap-blog.xml', sitemapBlog);
 
 // ── Cierre: 404 y manejo de errores (siempre al final) ─────────────────────
 aplicacion.use(rutaNoEncontrada);
