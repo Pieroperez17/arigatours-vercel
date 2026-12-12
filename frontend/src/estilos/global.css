@@ -2523,6 +2523,8 @@ main.bajo-cabecera { padding-top: 0; }
 
 .articulo-tarjeta:hover img { transform: scale(1.05); }
 
+a.articulo-tarjeta { text-decoration: none; }
+
 .articulo-tarjeta-texto {
   display: flex;
   flex-direction: column;
