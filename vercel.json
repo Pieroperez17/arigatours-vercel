@@ -8,6 +8,22 @@
       "destination": "/api"
     },
     {
+      "source": "/sakura-2027",
+      "destination": "/sakura-2027/index.html"
+    },
+    {
+      "source": "/sakura-2027/",
+      "destination": "/sakura-2027/index.html"
+    },
+    {
+      "source": "/sakura-2027/es",
+      "destination": "/sakura-2027/es/index.html"
+    },
+    {
+      "source": "/sakura-2027/es/",
+      "destination": "/sakura-2027/es/index.html"
+    },
+    {
       "source": "/blog/(.*)",
       "destination": "/api"
     },
