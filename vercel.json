@@ -22,6 +22,12 @@
     {
       "source": "/sakura-2027/es/",
       "destination": "/sakura-2027/es/index.html"
+      "source": "/blog/(.*)",
+      "destination": "/api"
+    },
+    {
+      "source": "/sitemap-blog.xml",
+      "destination": "/api"
     },
     {
       "source": "/((?!api/).*)",
