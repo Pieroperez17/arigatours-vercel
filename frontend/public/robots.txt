@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /panel
+Disallow: /api/
+
+Sitemap: https://arigatours.com/sitemap.xml
+Sitemap: https://arigatours.com/sitemap-blog.xml

@@ -17,6 +17,7 @@ import { IconoChat } from './Iconos.jsx';
 import { usarIdioma } from '../contexto/ContextoIdioma.jsx';
 import { usarRevelado } from '../ganchos/usarRevelado.js';
 import { enlaceWhatsapp } from '../configuracion/sitio.js';
+import { METADATOS } from '../configuracion/metadatos.js';
 import { reportarClicWhatsapp } from '../servicios/seguimiento.js';
 
 /*
@@ -38,7 +39,7 @@ const ES_PAGINA_DE_SOCIO = /^\/contacto\/[^/]+/;
 
 export default function Disenio() {
   const { pathname } = useLocation();
-  const { t } = usarIdioma();
+  const { t, idioma } = usarIdioma();
 
   const esPaginaDeSocio = ES_PAGINA_DE_SOCIO.test(pathname);
   const esPanel = pathname.startsWith('/panel');
@@ -48,6 +49,15 @@ export default function Disenio() {
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, [pathname]);
+
+  // Titulo y descripcion propios de cada pagina y de cada idioma.
+  useEffect(() => {
+    const datos = METADATOS[pathname]?.[idioma] || METADATOS[pathname]?.es;
+    if (!datos) return;
+    document.title = datos.titulo;
+    const descripcion = document.querySelector('meta[name="description"]');
+    if (descripcion) descripcion.setAttribute('content', datos.descripcion);
+  }, [pathname, idioma]);
 
   const conLlamadas = !esPaginaDeSocio && !esPanel;
 
