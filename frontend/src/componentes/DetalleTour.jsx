@@ -77,7 +77,7 @@ function enMinuscula(texto) {
   return /^\p{Lu}\p{Ll}/u.test(texto) ? texto.charAt(0).toLowerCase() + texto.slice(1) : texto;
 }
 
-export default function DetalleTour({ tour, fechaConsulta }) {
+export default function DetalleTour({ tour, fechaConsulta, comoPagina = false }) {
   const { t } = usarIdioma();
 
   const [indiceGaleria, setIndiceGaleria] = useState(0);
@@ -121,7 +121,9 @@ export default function DetalleTour({ tour, fechaConsulta }) {
     <article className="ficha">
       <div className="ficha-principal">
         <div className="entradilla">{tour.ciudad} · {esGratuito ? t.tourGratuito : esExperiencia ? t.tourExperiencia : t.tourPrivado}</div>
-        <h2 className="ficha-titulo">{tour.titulo}</h2>
+        {comoPagina
+          ? <h1 className="ficha-titulo">{tour.titulo}</h1>
+          : <h2 className="ficha-titulo">{tour.titulo}</h2>}
 
         {imagenes.length > 0 && (
           <div className="ficha-galeria">

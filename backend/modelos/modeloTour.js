@@ -82,6 +82,35 @@ export async function buscarPorId(id, idioma = IDIOMA_POR_DEFECTO) {
 }
 
 /**
+ * Idiomas en los que el tour tiene traduccion con titulo. Son los que tienen
+ * pagina propia (/tour/<id>, /en/tour/<id>, /ja/tour/<id>).
+ */
+export async function idiomasDisponibles(id) {
+  const { rows } = await consultar(
+    `SELECT idioma FROM tours_traducciones
+     WHERE tour_id = $1 AND titulo <> ''
+     ORDER BY idioma`,
+    [id]
+  );
+  return rows.map((fila) => fila.idioma);
+}
+
+/** Tours activos con sus idiomas y su ultima modificacion, para el sitemap. */
+export async function listarParaSitemap() {
+  const { rows } = await consultar(
+    `SELECT t.id,
+            t.actualizado_en AS "actualizadoEn",
+            ARRAY_AGG(tr.idioma ORDER BY tr.idioma) AS idiomas
+     FROM tours t
+     JOIN tours_traducciones tr ON tr.tour_id = t.id AND tr.titulo <> ''
+     WHERE t.activo = TRUE
+     GROUP BY t.id, t.actualizado_en, t.orden
+     ORDER BY t.orden ASC, t.id ASC`
+  );
+  return rows;
+}
+
+/**
  * Devuelve un tour con TODAS sus traducciones, para editarlo en el panel.
  * Forma: { id, ciudadClave, tipo, ..., traducciones: { es: {...}, en: {...} } }
  */

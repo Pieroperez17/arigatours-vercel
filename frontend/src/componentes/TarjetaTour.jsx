@@ -4,15 +4,19 @@
  * panel con la duracion y el precio; en pantallas tactiles, donde no hay
  * hover, ese panel se ve siempre.
  *
- * Con "destino" es un Link; con "alElegir", un boton que abre la ficha.
+ * Con "destino" es un Link; con "alElegir", un enlace real a la pagina del
+ * tour (/tour/<id>) que, con un clic normal, abre la ficha en el cajon como
+ * siempre. Con Ctrl o Cmd, o con el boton central, abre la pagina propia en
+ * otra pestana. El enlace es lo que siguen Google y los asistentes de IA.
  */
 
 import { Link } from 'react-router-dom';
 import { IconoReloj, IconoFlecha } from './Iconos.jsx';
 import { usarIdioma } from '../contexto/ContextoIdioma.jsx';
+import { rutaTour } from '../configuracion/rutasTour.js';
 
 export default function TarjetaTour({ tour, etiqueta, destino, alElegir, seleccionada = false }) {
-  const { t } = usarIdioma();
+  const { t, idioma } = usarIdioma();
 
   const contenido = (
     <>
@@ -44,8 +48,16 @@ export default function TarjetaTour({ tour, etiqueta, destino, alElegir, selecci
   }
 
   return (
-    <button type="button" className={clase} onClick={() => alElegir(tour)}>
+    <a
+      href={rutaTour(tour.id, idioma)}
+      className={clase}
+      onClick={(evento) => {
+        if (evento.metaKey || evento.ctrlKey || evento.shiftKey || evento.button !== 0) return;
+        evento.preventDefault();
+        alElegir(tour);
+      }}
+    >
       {contenido}
-    </button>
+    </a>
   );
 }

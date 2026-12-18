@@ -5,3 +5,4 @@ Disallow: /api/
 
 Sitemap: https://arigatours.com/sitemap.xml
 Sitemap: https://arigatours.com/sitemap-blog.xml
+Sitemap: https://arigatours.com/sitemap-tours.xml

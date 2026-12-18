@@ -3740,3 +3740,23 @@ a.articulo-tarjeta { text-decoration: none; }
 .pregunta summary:hover { color: var(--rojo); }
 .pregunta p { margin: 0 0 22px; line-height: 1.7; color: var(--texto); max-width: 640px; }
 @media (prefers-reduced-motion: reduce) { .pregunta summary::after { transition: none; } }
+
+/* =========================================
+   PAGINA PROPIA DE UN TOUR (/tour/<id>)
+   La misma ficha del cajon, en su propia direccion. Sin boton de cerrar,
+   la ficha no necesita el hueco de arriba.
+   ========================================= */
+.pagina-tour {
+  padding-top: clamp(24px, 4vw, 48px);
+}
+
+.pagina-tour-volver {
+  max-width: 1440px;
+  margin-inline: auto;
+  padding: 0 var(--margen);
+  font-size: 15px;
+}
+
+.pagina-tour-volver a:hover { color: var(--rojo); }
+
+.pagina-tour .ficha { padding-top: clamp(24px, 3vw, 40px); }
