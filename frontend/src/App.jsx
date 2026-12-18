@@ -13,6 +13,7 @@ import RutaProtegida from './componentes/RutaProtegida.jsx';
 
 import PaginaInicio from './paginas/PaginaInicio.jsx';
 import PaginaTours from './paginas/PaginaTours.jsx';
+import PaginaTour from './paginas/PaginaTour.jsx';
 import PaginaBlogs from './paginas/PaginaBlogs.jsx';
 import PaginaQuienesSomos from './paginas/PaginaQuienesSomos.jsx';
 import PaginaContacto from './paginas/PaginaContacto.jsx';
@@ -32,6 +33,10 @@ export default function App() {
         <Route path="/tours-privados" element={<PaginaTours variante="privados" />} />
         <Route path="/free-walking-tours" element={<PaginaTours variante="gratuitos" />} />
         <Route path="/experiencias" element={<PaginaTours variante="experiencias" />} />
+        {/* Pagina propia de cada tour, una direccion por idioma */}
+        <Route path="/tour/:id" element={<PaginaTour />} />
+        <Route path="/en/tour/:id" element={<PaginaTour />} />
+        <Route path="/ja/tour/:id" element={<PaginaTour />} />
 
         <Route path="/blogs" element={<PaginaBlogs />} />
         <Route path="/quienes-somos" element={<PaginaQuienesSomos />} />

@@ -146,6 +146,8 @@ export const TEXTOS = {
     // ── Generales ──
     cargando: 'Cargando…',
     volverInicio: 'Volver al inicio',
+    volverTours: 'Ver todos los tours',
+    volverExperiencias: 'Ver todas las experiencias',
     noEncontradaTitulo: 'Página no encontrada',
     noEncontradaTexto: 'La dirección que buscas no existe o fue movida.',
 
@@ -404,6 +406,8 @@ export const TEXTOS = {
 
     cargando: 'Loading…',
     volverInicio: 'Back to home',
+    volverTours: 'See all tours',
+    volverExperiencias: 'See all experiences',
     noEncontradaTitulo: 'Page not found',
     noEncontradaTexto: 'The address you are looking for does not exist or was moved.',
 
@@ -661,6 +665,8 @@ export const TEXTOS = {
 
     cargando: '読み込み中…',
     volverInicio: 'ホームに戻る',
+    volverTours: 'ツアー一覧を見る',
+    volverExperiencias: '体験一覧を見る',
     noEncontradaTitulo: 'ページが見つかりません',
     noEncontradaTexto: 'お探しのページは存在しないか、移動されました。',
 

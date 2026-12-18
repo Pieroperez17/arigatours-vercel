@@ -12,14 +12,14 @@
  */
 
 export const DOMINIO = 'https://arigatours.com';
-const WHATSAPP = '817038606139';
+export const WHATSAPP = '817038606139';
 
 /*
  * Etiqueta de Google Ads con Consent Mode, la misma de frontend/index.html.
  * Si alla cambia, hay que cambiarla aqui tambien. Cuenta cada clic a
  * wa.me de la pagina como conversion.
  */
-const ETIQUETA_GOOGLE_ADS = `
+export const ETIQUETA_GOOGLE_ADS = `
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -178,7 +178,7 @@ function cabeceraYPie(t) {
   return { cabecera, pie };
 }
 
-function documento({ idioma, titulo, descripcion, canonica, extraHead = '', cuerpo }) {
+export function documento({ idioma, titulo, descripcion, canonica, extraHead = '', cuerpo }) {
   return `<!DOCTYPE html>
 <html lang="${escapar(idioma)}">
 <head>

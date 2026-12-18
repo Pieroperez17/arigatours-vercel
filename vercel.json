@@ -2,6 +2,11 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "buildCommand": "npm run build",
   "outputDirectory": "frontend/dist",
+  "functions": {
+    "api/index.js": {
+      "includeFiles": "frontend/dist/index.html"
+    }
+  },
   "rewrites": [
     {
       "source": "/api/(.*)",
@@ -29,6 +34,22 @@
     },
     {
       "source": "/sitemap-blog.xml",
+      "destination": "/api"
+    },
+    {
+      "source": "/tour/:id",
+      "destination": "/api"
+    },
+    {
+      "source": "/:idioma(en|ja)/tour/:id",
+      "destination": "/api"
+    },
+    {
+      "source": "/sitemap-tours.xml",
+      "destination": "/api"
+    },
+    {
+      "source": "/:pagina(tours|tours-privados|free-walking-tours|experiencias|blogs|quienes-somos|contacto)",
       "destination": "/api"
     },
     {
