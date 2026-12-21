@@ -51,9 +51,9 @@ export const SITIO = {
   whatsapp: '817038606139',
 
   redes: {
-    facebook: 'https://facebook.com/',
-    instagram: 'https://instagram.com/arigatourss',
-    tiktok: 'https://tiktok.com/',
+    facebook: 'https://www.facebook.com/968757072982008',
+    instagram: 'https://www.instagram.com/arigatourss/',
+    tiktok: 'https://www.tiktok.com/@arigatourss',
   },
 
   // Fichas publicas donde viven las resenas que se citan en el inicio.

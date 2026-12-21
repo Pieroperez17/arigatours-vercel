@@ -9,6 +9,7 @@
 
 import { consultar, conTransaccion } from '../configuracion/baseDatos.js';
 import { IDIOMAS_VALIDOS, IDIOMA_POR_DEFECTO } from '../utilidades/ayudas.js';
+import { conDuracionTraducida } from '../utilidades/duracion.js';
 
 // Bloque SELECT compartido por las consultas de lectura.
 // "tr" es la traduccion pedida y "base" la traduccion en espanol (respaldo).
@@ -69,7 +70,8 @@ export async function listar({ idioma, tipo, ciudad, soloActivos = true } = {}) 
     parametros
   );
 
-  return rows;
+  // La duracion se guarda una sola vez, en espanol: se traduce al leer.
+  return rows.map((tour) => conDuracionTraducida(tour, parametros[0]));
 }
 
 /** Devuelve un tour por su id, o null si no existe. */
@@ -78,7 +80,7 @@ export async function buscarPorId(id, idioma = IDIOMA_POR_DEFECTO) {
     `${SELECCION} WHERE t.id = $2 LIMIT 1`,
     [idioma, id]
   );
-  return rows[0] || null;
+  return conDuracionTraducida(rows[0], idioma) || null;
 }
 
 /**

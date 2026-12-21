@@ -7,8 +7,8 @@
   "scripts": {
     "dev": "node --watch backend/servidor.js",
     "iniciar": "node backend/servidor.js",
-    "construir": "npm install --prefix frontend && npm run build --prefix frontend",
-    "build": "npm install --prefix frontend && npm run build --prefix frontend",
+    "construir": "npm install --prefix frontend && npm run build --prefix frontend && node backend/scripts/apartarPlantilla.js",
+    "build": "npm install --prefix frontend && npm run build --prefix frontend && node backend/scripts/apartarPlantilla.js",
     "migrar": "node backend/scripts/migrarEsquema.js",
     "sembrar": "node backend/scripts/sembrarDatos.js",
     "sembrar:socios": "node backend/scripts/sembrarSocios.js",
