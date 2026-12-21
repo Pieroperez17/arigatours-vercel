@@ -1,0 +1,46 @@
+# Comprobacion de los pull requests de articulos del blog.
+#
+#  · Valida todos los archivos de contenido/blog/ (formato y HTML permitido).
+#  · Si la rama se llama blog/..., exige que el PR solo toque contenido:
+#    contenido/blog/ y frontend/public/blog-imagenes/. Asi un PR de un
+#    articulo nunca puede llevar cambios de diseno o de funciones.
+#
+# No publica nada: eso solo pasa al desplegar master en Vercel.
+
+name: Blog
+
+on:
+  pull_request:
+    branches: [master]
+
+permissions:
+  contents: read
+
+jobs:
+  articulos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Solo contenido en ramas blog/
+        if: startsWith(github.head_ref, 'blog/')
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          fuera=$(git diff --name-only "$BASE"...HEAD | grep -vE '^(contenido/blog/|frontend/public/blog-imagenes/)' || true)
+          if [ -n "$fuera" ]; then
+            echo "Este PR de blog toca archivos que no son contenido:"
+            echo "$fuera"
+            exit 1
+          fi
+
+      - name: Validar articulos
+        run: |
+          npm ci --omit=dev --ignore-scripts
+          node backend/scripts/sincronizarBlog.js
