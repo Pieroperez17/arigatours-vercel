@@ -29,6 +29,7 @@ import { PAGINAS_FIJAS } from './utilidades/paginaTour.js';
 import rutasContacto from './rutas/rutasContacto.js';
 import rutasSocios from './rutas/rutasSocios.js';
 import rutasPortadas from './rutas/rutasPortadas.js';
+import rutasMomentos from './rutas/rutasMomentos.js';
 
 const aplicacion = express();
 const PUERTO = Number(process.env.PUERTO) || 4020;
@@ -90,6 +91,7 @@ aplicacion.use('/api/blogs', rutasBlogs);
 aplicacion.use('/api/contacto', rutasContacto);
 aplicacion.use('/api/socios', rutasSocios);
 aplicacion.use('/api/portadas', rutasPortadas);
+aplicacion.use('/api/momentos', rutasMomentos);
 
 // Paginas del blog con el texto en el HTML (vercel.json las reescribe aqui).
 aplicacion.get('/blog/:id', paginaArticulo);

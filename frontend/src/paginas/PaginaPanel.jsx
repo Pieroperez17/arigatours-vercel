@@ -2,7 +2,8 @@
  * Panel de administracion.
  *
  * Si no hay sesion muestra el formulario de ingreso; si la hay, muestra las
- * tres secciones de gestion: tours, blogs y consultas recibidas.
+ * secciones de gestion: tours, blogs, consultas, contactos, portadas,
+ * momentos (fotos de Quienes somos) y cuenta.
  */
 
 import { useState } from 'react';
@@ -14,6 +15,7 @@ import GestionBlogs from '../componentes/panel/GestionBlogs.jsx';
 import GestionConsultas from '../componentes/panel/GestionConsultas.jsx';
 import GestionSocios from '../componentes/panel/GestionSocios.jsx';
 import GestionPortadas from '../componentes/panel/GestionPortadas.jsx';
+import GestionMomentos from '../componentes/panel/GestionMomentos.jsx';
 import GestionCuenta from '../componentes/panel/GestionCuenta.jsx';
 
 const SECCIONES = [
@@ -22,6 +24,7 @@ const SECCIONES = [
   { clave: 'consultas', etiqueta: 'Consultas', icono: 'fa-envelope-open-text' },
   { clave: 'contactos', etiqueta: 'Contactos', icono: 'fa-address-card' },
   { clave: 'portadas', etiqueta: 'Portadas', icono: 'fa-images' },
+  { clave: 'momentos', etiqueta: 'Momentos', icono: 'fa-camera-retro' },
   { clave: 'cuenta', etiqueta: 'Mi cuenta', icono: 'fa-user-gear' },
 ];
 
@@ -66,6 +69,7 @@ export default function PaginaPanel() {
       {seccion === 'consultas' && <GestionConsultas />}
       {seccion === 'contactos' && <GestionSocios />}
       {seccion === 'portadas' && <GestionPortadas />}
+      {seccion === 'momentos' && <GestionMomentos />}
       {seccion === 'cuenta' && <GestionCuenta />}
     </div>
   );
