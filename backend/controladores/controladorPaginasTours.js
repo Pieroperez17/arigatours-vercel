@@ -5,6 +5,8 @@
  *   GET /tours, /experiencias, /quienes-somos… → titulo, descripcion y, en
  *                                                 los catalogos, la lista
  *                                                 de tours con enlace
+ *   GET /                                       → la portada: presentacion,
+ *                                                 tours por ciudad y preguntas
  *   GET /sitemap-tours.xml                     → cada tour en cada idioma
  *
  * vercel.json reescribe esas direcciones hacia la API. Devuelven el
@@ -16,7 +18,7 @@
 import * as Tour from '../modelos/modeloTour.js';
 import { leerPlantilla, inyectar } from '../utilidades/plantillaApp.js';
 import {
-  partesTour, partesTourNoEncontrado, partesListado, xmlSitemapTours, rutaTour, LISTADOS,
+  partesTour, partesTourNoEncontrado, partesListado, partesPortada, xmlSitemapTours, rutaTour, LISTADOS,
 } from '../utilidades/paginaTour.js';
 
 const CACHE_CDN = 'public, max-age=0, s-maxage=300, stale-while-revalidate=86400';
@@ -32,7 +34,7 @@ function enviarHtml(respuesta, html, { estado = 200, cache = CACHE_CDN } = {}) {
 
 /** Si algo falla, la web de siempre: React pinta la pagina en el navegador. */
 function servirSinContenido(respuesta, siguiente, error) {
-  console.error('[paginas-tours] Se sirve el index.html sin contenido:', error?.message || error);
+  console.error('[paginas-tours] Se sirve app.html sin contenido:', error?.message || error);
   const plantilla = leerPlantilla();
   if (!plantilla) return siguiente(error);
   return enviarHtml(respuesta, plantilla, { cache: 'no-store' });
@@ -43,7 +45,7 @@ export async function paginaTour(peticion, respuesta, siguiente) {
 
   try {
     const plantilla = leerPlantilla();
-    if (!plantilla) throw new Error('No se encontro frontend/dist/index.html');
+    if (!plantilla) throw new Error('No se encontro frontend/dist/app.html');
 
     const tour = await Tour.buscarPorId(peticion.params.id, idioma);
 
@@ -72,7 +74,7 @@ export async function paginaTour(peticion, respuesta, siguiente) {
 export async function paginaListado(peticion, respuesta, siguiente) {
   try {
     const plantilla = leerPlantilla();
-    if (!plantilla) throw new Error('No se encontro frontend/dist/index.html');
+    if (!plantilla) throw new Error('No se encontro frontend/dist/app.html');
 
     const ruta = peticion.path.replace(/\/+$/, '') || '/';
     let tours = [];
@@ -90,6 +92,25 @@ export async function paginaListado(peticion, respuesta, siguiente) {
     if (!partes) return enviarHtml(respuesta, plantilla);
 
     return enviarHtml(respuesta, inyectar(plantilla, partes));
+  } catch (error) {
+    return servirSinContenido(respuesta, siguiente, error);
+  }
+}
+
+export async function paginaPortada(_peticion, respuesta, siguiente) {
+  try {
+    const plantilla = leerPlantilla();
+    if (!plantilla) throw new Error('No se encontro frontend/dist/app.html');
+
+    let tours = [];
+    try {
+      tours = await Tour.listar({ idioma: 'es' });
+    } catch (error) {
+      // Sin base de datos la portada sale igual, solo sin la lista de tours.
+      console.error('[paginas-tours] No se pudo leer la lista de tours:', error.message);
+    }
+
+    return enviarHtml(respuesta, inyectar(plantilla, partesPortada(tours)));
   } catch (error) {
     return servirSinContenido(respuesta, siguiente, error);
   }

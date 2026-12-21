@@ -13,6 +13,7 @@
 
 import { DOMINIO, WHATSAPP, escapar, urlAbsoluta } from './paginaArticulo.js';
 import { METADATOS } from '../../frontend/src/configuracion/metadatos.js';
+import { TEXTOS as TEXTOS_WEB, PARRAFOS_QUIENES_SOMOS } from '../../frontend/src/traducciones/textos.js';
 
 export const IDIOMAS_TOUR = ['es', 'en', 'ja'];
 
@@ -310,4 +311,88 @@ export function xmlSitemapTours(tours) {
 ${entradas.join('\n')}
 </urlset>
 `;
+}
+
+/**
+ * Partes de la portada (/). Como el resto de paginas fijas va en espanol:
+ * titulo y descripcion de metadatos.js, el texto de presentacion, los tours
+ * agrupados por ciudad con enlace a cada uno, el bloque "Vivimos aqui" y las
+ * preguntas frecuentes (con sus datos FAQPage), y los enlaces a las
+ * secciones. Los textos salen de traducciones/textos.js, los mismos que
+ * pinta PaginaInicio.jsx, para que lo que lee Google coincida con la web.
+ */
+export function partesPortada(tours = []) {
+  const meta = METADATOS['/'].es;
+  const t = TEXTOS_WEB.es;
+  const parrafos = PARRAFOS_QUIENES_SOMOS.es || [];
+  const sinEnfasis = (texto = '') => String(texto).replace(/\*/g, '');
+
+  // Igual que PaginaInicio.jsx: la portada cuenta tours; las experiencias van aparte.
+  const porCiudad = new Map();
+  for (const tour of tours.filter((tour) => tour.tipo !== 'experiencia')) {
+    const nombre = tour.ciudad || '';
+    if (!porCiudad.has(nombre)) porCiudad.set(nombre, []);
+    porCiudad.get(nombre).push(tour);
+  }
+
+  const preguntas = (t.preguntasFrecuentes || []).filter((p) => p?.pregunta && p?.respuesta);
+
+  const datos = [];
+  if (preguntas.length) {
+    datos.push({
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: preguntas.map((p) => ({
+        '@type': 'Question',
+        name: p.pregunta,
+        acceptedAnswer: { '@type': 'Answer', text: p.respuesta },
+      })),
+    });
+  }
+
+  const alternas = [{ hreflang: 'es', href: `${DOMINIO}/` }, { hreflang: 'x-default', href: `${DOMINIO}/` }];
+
+  const head = [
+    etiquetasComunes({
+      idioma: 'es',
+      titulo: meta.titulo,
+      descripcion: meta.descripcion,
+      url: `${DOMINIO}/`,
+      imagen: `${DOMINIO}/recursos/logo-neko.webp`,
+      alternas,
+    }),
+    ...datos.map(jsonLd),
+    ESTILO_PREVIO,
+  ].join('\n    ');
+
+  const secciones = [
+    ['/tours', 'Tours'],
+    ['/tours-privados', 'Tours privados'],
+    ['/free-walking-tours', 'Free walking tours'],
+    ['/experiencias', 'Experiencias'],
+    ['/blogs', 'Blog'],
+    ['/quienes-somos', 'Quiénes somos'],
+    ['/contacto', 'Contacto'],
+  ];
+
+  const contenido = `
+<section class="previo">
+  <h1>${escapar(meta.titulo.replace(/^ArigaTours\s*—\s*/, ''))}</h1>
+  <p>${escapar(meta.descripcion)}</p>
+  ${parrafos[0] ? `<p>${escapar(parrafos[0])}</p>` : ''}
+  ${porCiudad.size ? `<h2>Tours por ciudad</h2>${[...porCiudad].map(([ciudad, lista]) => `
+  <h3>${escapar(ciudad)}</h3>
+  <ul>${lista.map((tour) => `<li><a href="${rutaTour(tour.id)}">${escapar(tour.titulo)}</a>${
+      [tour.duracion, tour.precio].filter(Boolean).length
+        ? ` — ${escapar([tour.duracion, tour.precio].filter(Boolean).join(' · '))}`
+        : ''
+    }</li>`).join('')}</ul>`).join('')}` : ''}
+  ${t.nosotrosTexto ? `<h2>${escapar(sinEnfasis(t.nosotrosTitulo))}</h2><p>${escapar(t.nosotrosTexto)}</p>` : ''}
+  ${preguntas.length ? `<h2>${escapar(t.preguntasEntradilla || 'Preguntas frecuentes')}</h2>
+  ${preguntas.map((p) => `<h3>${escapar(p.pregunta)}</h3><p>${escapar(p.respuesta)}</p>`).join('\n  ')}` : ''}
+  <nav><ul>${secciones.map(([ruta, nombre]) => `<li><a href="${ruta}">${escapar(nombre)}</a></li>`).join('')}</ul></nav>
+  <p><a href="https://wa.me/${WHATSAPP}">${escapar(textos('es').reservar)}</a></p>
+</section>`;
+
+  return { idioma: 'es', titulo: escapar(meta.titulo), descripcion: escapar(meta.descripcion), head, contenido };
 }

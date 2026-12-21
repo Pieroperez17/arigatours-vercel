@@ -4,7 +4,7 @@
   "outputDirectory": "frontend/dist",
   "functions": {
     "api/index.js": {
-      "includeFiles": "frontend/dist/index.html"
+      "includeFiles": "frontend/dist/app.html"
     }
   },
   "rewrites": [
@@ -37,6 +37,10 @@
       "destination": "/api"
     },
     {
+      "source": "/",
+      "destination": "/api"
+    },
+    {
       "source": "/tour/:id",
       "destination": "/api"
     },
@@ -54,7 +58,7 @@
     },
     {
       "source": "/((?!api/).*)",
-      "destination": "/index.html"
+      "destination": "/app.html"
     }
   ]
 }

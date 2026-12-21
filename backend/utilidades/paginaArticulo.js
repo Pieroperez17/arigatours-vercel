@@ -11,7 +11,7 @@
  * y devuelven texto. La ruta que las usa esta en controladorPaginasBlog.js.
  */
 
-export const DOMINIO = 'https://arigatours.com';
+export const DOMINIO = 'https://www.arigatours.com';
 export const WHATSAPP = '817038606139';
 
 /*

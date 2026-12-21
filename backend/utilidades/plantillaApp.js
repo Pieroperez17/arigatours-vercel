@@ -1,5 +1,5 @@
 /**
- * Plantilla de la web de React (frontend/dist/index.html) con el <head> y el
+ * Plantilla de la web de React (frontend/dist/app.html) con el <head> y el
  * contenido de una pagina concreta ya puestos.
  *
  * Asi una direccion como /tour/tour-kamakura llega con su titulo, su
@@ -9,6 +9,12 @@
  * pagina de siempre encima (createRoot sustituye lo que hubiera en #raiz).
  *
  * vercel.json incluye el archivo en la funcion (functions → includeFiles).
+ *
+ * Se llama app.html y no index.html a proposito: Vercel sirve un archivo
+ * estatico antes que cualquier rewrite, y con un dist/index.html la portada
+ * (/) nunca llegaba a esta funcion. El build lo renombra
+ * (backend/scripts/apartarPlantilla.js) y vercel.json manda el resto de
+ * rutas de la app a /app.html.
  */
 
 import { readFileSync } from 'fs';
@@ -16,8 +22,8 @@ import { join } from 'path';
 import { fileURLToPath } from 'url';
 
 const CANDIDATOS = [
-  join(process.cwd(), 'frontend', 'dist', 'index.html'),
-  fileURLToPath(new URL('../../frontend/dist/index.html', import.meta.url)),
+  join(process.cwd(), 'frontend', 'dist', 'app.html'),
+  fileURLToPath(new URL('../../frontend/dist/app.html', import.meta.url)),
 ];
 
 let enMemoria = null;
@@ -45,7 +51,7 @@ export function leerPlantilla() {
  */
 export function inyectar(plantilla, { idioma = 'es', titulo, descripcion, head = '', contenido = '' }) {
   if (!/<title>[\s\S]*?<\/title>/.test(plantilla) || !plantilla.includes('<div id="raiz"></div>')) {
-    throw new Error('frontend/dist/index.html no tiene la forma esperada.');
+    throw new Error('frontend/dist/app.html no tiene la forma esperada.');
   }
 
   return plantilla

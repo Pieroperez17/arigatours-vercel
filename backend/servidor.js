@@ -24,7 +24,7 @@ import rutasAutenticacion from './rutas/rutasAutenticacion.js';
 import rutasTours from './rutas/rutasTours.js';
 import rutasBlogs from './rutas/rutasBlogs.js';
 import { paginaArticulo, sitemapBlog } from './controladores/controladorPaginasBlog.js';
-import { paginaTour, paginaListado, sitemapTours } from './controladores/controladorPaginasTours.js';
+import { paginaTour, paginaListado, paginaPortada, sitemapTours } from './controladores/controladorPaginasTours.js';
 import { PAGINAS_FIJAS } from './utilidades/paginaTour.js';
 import rutasContacto from './rutas/rutasContacto.js';
 import rutasSocios from './rutas/rutasSocios.js';
@@ -97,6 +97,7 @@ aplicacion.get('/sitemap-blog.xml', sitemapBlog);
 
 // Paginas de tours y paginas fijas con el texto en el HTML (tambien las
 // reescribe vercel.json). Cada tour tiene una direccion por idioma.
+aplicacion.get('/', paginaPortada);
 aplicacion.get('/tour/:id', paginaTour);
 aplicacion.get('/:idioma(en|ja)/tour/:id', paginaTour);
 aplicacion.get('/sitemap-tours.xml', sitemapTours);
