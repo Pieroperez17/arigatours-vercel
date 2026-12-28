@@ -1,0 +1,47 @@
+{
+  "tipo": "experiencia",
+  "ciudad": "fuji",
+  "categoria": "sakura",
+  "duracion": "10–12 horas",
+  "orden": 909,
+  "imagen": "/servicios-imagenes/sakura-fuji-chureito.webp",
+  "es": {
+    "titulo": "Fuji Sakura Experience: el monte Fuji y los cinco lagos desde Tokio",
+    "descripcion": "Un día completo desde Tokio hasta la región de los cinco lagos, donde los cerezos suelen florecer después que en la ciudad. Miradores según la visibilidad y el festival de Kawaguchiko si coincide.<br><br><strong>Itinerario:</strong><br>07:30 · Recogida en Tokio<br>10:00 · Llegada a la región de los cinco lagos<br>10:30 · Miradores según la visibilidad<br>12:00 · Almuerzo libre<br>13:00 · Festival de Kawaguchiko, si coincide<br>14:00–16:00 · Fotografía opcional y tiempo libre<br>16:00 · Regreso; llegada a Tokio hacia las 18:30–19:30<br><br><strong>Bueno saber:</strong><br>No garantizamos las vistas del Fuji: dependen de las nubes. La excursión estándar no incluye la iluminación nocturna.",
+    "puntoEncuentro": "Tu hotel en Tokio",
+    "incluye": [
+      "Guía y vehículo privado con conductor autorizado durante todo el día"
+    ],
+    "noIncluye": [
+      "Almuerzo",
+      "Entradas",
+      "Fotografía opcional"
+    ]
+  },
+  "en": {
+    "titulo": "Fuji Sakura Experience: Mount Fuji and the Five Lakes from Tokyo",
+    "descripcion": "A full day from Tokyo to the Fuji Five Lakes, where cherry trees usually bloom later than in the city. Viewpoints chosen by visibility, and the Kawaguchiko festival if it coincides.<br><br><strong>Itinerary:</strong><br>07:30 · Pick-up in Tokyo<br>10:00 · Arrival at the Five Lakes<br>10:30 · Viewpoints depending on visibility<br>12:00 · Lunch on your own<br>13:00 · Kawaguchiko festival, if it coincides<br>14:00–16:00 · Optional photography and free time<br>16:00 · Return; arrival in Tokyo around 18:30–19:30<br><br><strong>Good to know:</strong><br>Fuji views are not guaranteed: they depend on the clouds. The standard trip does not include the evening illumination.",
+    "puntoEncuentro": "Your hotel in Tokyo",
+    "incluye": [
+      "Guide and private vehicle with a licensed driver for the whole day"
+    ],
+    "noIncluye": [
+      "Lunch",
+      "Entrance tickets",
+      "Optional photography"
+    ]
+  },
+  "ja": {
+    "titulo": "富士さくら体験：東京発 富士山と富士五湖",
+    "descripcion": "東京から富士五湖への日帰り。桜は都心より遅れて咲くことが多い地域です。天候に合わせた展望スポットと、開催時には河口湖の桜まつりへ。<br><br><strong>旅程：</strong><br>07:30 · 東京でお迎え<br>10:00 · 富士五湖に到着<br>10:30 · 視界に合わせて展望スポットへ<br>12:00 · 昼食（各自）<br>13:00 · 河口湖の桜まつり（開催時）<br>14:00〜16:00 · 写真撮影（任意）と自由時間<br>16:00 · 帰路。東京着は18:30〜19:30頃<br><br><strong>ご案内：</strong><br>富士山の眺望は雲次第のため保証できません。通常のツアーには夜間ライトアップは含まれません。",
+    "puntoEncuentro": "東京のホテル",
+    "incluye": [
+      "終日のガイドと許可を受けた運転手付き専用車"
+    ],
+    "noIncluye": [
+      "昼食",
+      "入場料",
+      "写真撮影（任意）"
+    ]
+  }
+}

@@ -3934,3 +3934,9 @@ a.articulo-tarjeta { text-decoration: none; }
 @media (prefers-reduced-motion: reduce) {
   .temporada-petalos { display: none; }
 }
+
+.temporada-todas {
+  position: relative;
+  margin: clamp(28px, 3vw, 40px) 0 0;
+  text-align: center;
+}

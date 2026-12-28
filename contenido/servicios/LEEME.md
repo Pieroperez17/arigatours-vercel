@@ -34,7 +34,7 @@ las muestra en su sección de temporada.
 | Campo       | Obligatorio | Notas |
 |-------------|-------------|-------|
 | `tipo`      | sí          | `experiencia` o `privado` |
-| `ciudad`    | sí          | `tokio`, `kioto`, `osaka`, `kobe`, `nara`, `himeji`, `fuji` |
+| `ciudad`    | sí          | `tokio`, `kioto`, `osaka`, `kobe`, `nara`, `himeji`, `fuji`, `kawazu` |
 | `categoria` | sí          | `sakura`, `cultura`, `gastronomia`, `naturaleza` |
 | `duracion`  | sí          | En español (`3 horas`, `7–8 horas`); la web la traduce |
 | `orden`     | no          | Número; menor = sale antes. Por defecto 900 |

@@ -21,6 +21,7 @@ export const NOMBRES_CIUDAD = {
   nara: { es: 'Nara', en: 'Nara', ja: '奈良' },
   himeji: { es: 'Himeji', en: 'Himeji', ja: '姫路' },
   fuji: { es: 'Monte Fuji', en: 'Mount Fuji', ja: '富士山' },
+  kawazu: { es: 'Kawazu (Izu)', en: 'Kawazu (Izu)', ja: '河津（伊豆）' },
 };
 
 /** La categoria se guarda en "tematica", que ya sirve de filtro en la web. */

@@ -23,6 +23,9 @@ import { reportarClicWhatsapp } from '../servicios/seguimiento.js';
 
 export const PREFIJO_SAKURA = 'exp-sakura-';
 
+/** Cuantas experiencias se ven en la portada; el resto, en /experiencias. */
+const EN_PORTADA = 4;
+
 /** Posicion, retraso y tamano de cada petalo: pocos, para no cargar la vista. */
 const PETALOS = [
   { x: 6, retraso: 0, duracion: 13, tamano: 14 },
@@ -68,7 +71,7 @@ export default function TemporadaSakura({ tours = [] }) {
 
       {experiencias.length > 0 && (
         <ul className="temporada-rejilla">
-          {experiencias.map((tour) => (
+          {experiencias.slice(0, EN_PORTADA).map((tour) => (
             <li key={tour.id} className="revelar">
               <Link to={rutaTour(tour.id, idioma)} className="temporada-polaroid">
                 <span className="temporada-foto">
@@ -83,6 +86,14 @@ export default function TemporadaSakura({ tours = [] }) {
             </li>
           ))}
         </ul>
+      )}
+
+      {experiencias.length > EN_PORTADA && (
+        <p className="temporada-todas revelar">
+          <Link to={`/experiencias?tematica=${encodeURIComponent(experiencias[0].tematica || '')}`} className="enlace-flecha">
+            {t.sakuraVerTodas.replace('{n}', experiencias.length)} <IconoFlecha tamano={18} />
+          </Link>
+        </p>
       )}
 
       <div className="temporada-botones revelar">

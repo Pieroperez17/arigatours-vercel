@@ -1,0 +1,44 @@
+{
+  "tipo": "experiencia",
+  "ciudad": "kioto",
+  "categoria": "sakura",
+  "duracion": "3 horas",
+  "orden": 905,
+  "imagen": "/servicios-imagenes/sakura-wagashi-matcha.webp",
+  "es": {
+    "titulo": "Sweet Sakura: templos de Kioto y taller de wagashi",
+    "descripcion": "Una mañana dulce en Kioto: Sanjūsangen-dō, el santuario Toyokuni y Kanshundo y, para terminar, un taller de wagashi, los dulces tradicionales japoneses, con matcha.<br><br><strong>Itinerario:</strong><br>09:30 · Encuentro con el guía<br>09:40 · Sanjūsangen-dō<br>10:30 · Santuario Toyokuni<br>10:50 · Kanshundo<br>11:00 · Taller de wagashi y té (unos 75 minutos)<br>12:30 · Fin del recorrido<br><br><strong>Bueno saber:</strong><br>El taller lo imparte el artesano del local. Antes de reservar confirmamos plazas, idioma, horario y los diseños de sakura del taller.",
+    "puntoEncuentro": "Sanjūsangen-dō (Kioto); el punto exacto se confirma al reservar",
+    "incluye": [
+      "Guía durante 3 horas por Sanjūsangen-dō, Toyokuni y Kanshundo"
+    ],
+    "noIncluye": [
+      "Entradas",
+      "Taller de wagashi (se paga en el local)"
+    ]
+  },
+  "en": {
+    "titulo": "Sweet Sakura: Kyoto temples and a wagashi workshop",
+    "descripcion": "A sweet morning in Kyoto: Sanjūsangen-dō, Toyokuni Shrine and Kanshundo, finishing with a wagashi workshop, Japan's traditional sweets, with matcha.<br><br><strong>Itinerary:</strong><br>09:30 · Meet your guide<br>09:40 · Sanjūsangen-dō<br>10:30 · Toyokuni Shrine<br>10:50 · Kanshundo<br>11:00 · Wagashi and tea workshop (about 75 minutes)<br>12:30 · End<br><br><strong>Good to know:</strong><br>The workshop is run by the shop's artisan. Before booking we confirm places, language, time and the workshop's sakura designs.",
+    "puntoEncuentro": "Sanjūsangen-dō (Kyoto); exact spot confirmed when you book",
+    "incluye": [
+      "Guide for 3 hours at Sanjūsangen-dō, Toyokuni and Kanshundo"
+    ],
+    "noIncluye": [
+      "Entrance tickets",
+      "Wagashi workshop (paid at the shop)"
+    ]
+  },
+  "ja": {
+    "titulo": "スイート桜：京都の寺社と和菓子づくり体験",
+    "descripcion": "京都の甘い朝。三十三間堂、豊国神社、甘春堂を巡り、最後は抹茶とともに伝統の和菓子づくりを体験します。<br><br><strong>旅程：</strong><br>09:30 · ガイドと合流<br>09:40 · 三十三間堂<br>10:30 · 豊国神社<br>10:50 · 甘春堂<br>11:00 · 和菓子づくりとお茶（約75分）<br>12:30 · 終了<br><br><strong>ご案内：</strong><br>体験はお店の職人が行います。ご予約前に、定員、言語、時間、桜のデザインを確認します。",
+    "puntoEncuentro": "三十三間堂（京都）。詳しい場所はご予約時にご案内します",
+    "incluye": [
+      "三十三間堂・豊国神社・甘春堂のガイド（3時間）"
+    ],
+    "noIncluye": [
+      "拝観料",
+      "和菓子づくり体験（店舗でお支払い）"
+    ]
+  }
+}

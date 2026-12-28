@@ -1,0 +1,44 @@
+{
+  "tipo": "experiencia",
+  "ciudad": "osaka",
+  "categoria": "sakura",
+  "duracion": "5 horas",
+  "orden": 906,
+  "imagen": "/servicios-imagenes/sakura-castillo-osaka.webp",
+  "es": {
+    "titulo": "Osaka Spring Experience: castillo de Osaka y río Okawa",
+    "descripcion": "Los cerezos alrededor del castillo de Osaka y un paseo por la ciudad y el río Okawa con un guía local. Una forma tranquila de vivir el hanami en la gran ciudad de Kansai.<br><br><strong>Itinerario:</strong><br>10:00 · Encuentro con el guía<br>10:30 · Castillo de Osaka y alrededores<br>12:00 · Almuerzo libre<br>13:00 · Recorrido por la ciudad y el río Okawa<br>15:00 · Fin<br><br><strong>Bueno saber:</strong><br>Como extra independiente: la Casa de la Moneda (acceso de temporada limitado) o un crucero de unos 25 minutos por el Okawa desde Hachikenyahama. Sus fechas de 2027 están pendientes de anuncio.",
+    "puntoEncuentro": "Castillo de Osaka; el punto exacto se confirma al reservar",
+    "incluye": [
+      "Guía local durante 5 horas"
+    ],
+    "noIncluye": [
+      "Almuerzo",
+      "Entradas"
+    ]
+  },
+  "en": {
+    "titulo": "Osaka Spring Experience: Osaka Castle and the Okawa River",
+    "descripcion": "The cherry blossoms around Osaka Castle and a walk through the city and along the Okawa River with a local guide. A relaxed way to enjoy hanami in Kansai's big city.<br><br><strong>Itinerary:</strong><br>10:00 · Meet your guide<br>10:30 · Osaka Castle and surroundings<br>12:00 · Lunch on your own<br>13:00 · City and Okawa River walk<br>15:00 · End<br><br><strong>Good to know:</strong><br>Optional and independent: the Japan Mint (limited seasonal access) or a 25-minute Okawa River cruise from Hachikenyahama. Their 2027 dates have not been announced yet.",
+    "puntoEncuentro": "Osaka Castle; exact spot confirmed when you book",
+    "incluye": [
+      "Local guide for 5 hours"
+    ],
+    "noIncluye": [
+      "Lunch",
+      "Entrance tickets"
+    ]
+  },
+  "ja": {
+    "titulo": "大阪スプリング体験：大阪城と大川",
+    "descripcion": "大阪城周辺の桜と、地元ガイドと歩く街と大川沿いの散策。関西の大都市でゆったり楽しむお花見です。<br><br><strong>旅程：</strong><br>10:00 · ガイドと合流<br>10:30 · 大阪城とその周辺<br>12:00 · 昼食（各自）<br>13:00 · 街と大川沿いの散策<br>15:00 · 終了<br><br><strong>ご案内：</strong><br>別途・任意：造幣局（季節限定・入場制限あり）、または八軒家浜からの約25分の大川クルーズ。2027年の日程は未発表です。",
+    "puntoEncuentro": "大阪城。詳しい場所はご予約時にご案内します",
+    "incluye": [
+      "地元ガイド（5時間）"
+    ],
+    "noIncluye": [
+      "昼食",
+      "入場料"
+    ]
+  }
+}

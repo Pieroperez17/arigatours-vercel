@@ -1,0 +1,44 @@
+{
+  "tipo": "experiencia",
+  "ciudad": "kawazu",
+  "categoria": "sakura",
+  "duracion": "Día completo",
+  "orden": 910,
+  "imagen": "/servicios-imagenes/sakura-kawazu.webp",
+  "es": {
+    "titulo": "Early Sakura Kawazu: los cerezos de febrero desde Tokio",
+    "descripcion": "Los cerezos de Kawazu florecen semanas antes que los de Tokio, con un rosa intenso. Una escapada de un día en el tren Odoriko para pasear junto al río, probar la comida del festival y ver el árbol original de esta variedad.<br><br><strong>Itinerario:</strong><br>08:00 · Salida de Tokio en el tren Odoriko<br>Mañana · Paseo junto al río Kawazu<br>Mediodía · Gastronomía del festival<br>Tarde · El árbol original y tiempo libre<br>19:30 · Llegada estimada a Tokio<br><br><strong>Bueno saber:</strong><br>Festival anunciado del 6 de febrero al 7 de marzo de 2027. Las conexiones y plazas del tren se confirman al reservar.",
+    "puntoEncuentro": "Estación de Tokio; el punto exacto se confirma al reservar",
+    "incluye": [
+      "Guía acompañante opcional: puedes hacer la excursión con o sin guía"
+    ],
+    "noIncluye": [
+      "Billetes del tren Odoriko",
+      "Comidas y gastos del festival"
+    ]
+  },
+  "en": {
+    "titulo": "Early Sakura Kawazu: February cherry blossoms from Tokyo",
+    "descripcion": "Kawazu's deep-pink cherries bloom weeks before Tokyo's. A day trip on the Odoriko train to walk along the river, try the festival food and see the original tree of the variety.<br><br><strong>Itinerary:</strong><br>08:00 · Depart Tokyo on the Odoriko train<br>Morning · Walk along the Kawazu River<br>Midday · Festival food<br>Afternoon · The original tree and free time<br>19:30 · Estimated arrival in Tokyo<br><br><strong>Good to know:</strong><br>The festival is announced from February 6 to March 7, 2027. Train connections and seats are confirmed when you book.",
+    "puntoEncuentro": "Tokyo Station; exact spot confirmed when you book",
+    "incluye": [
+      "Optional accompanying guide: do the trip with or without a guide"
+    ],
+    "noIncluye": [
+      "Odoriko train tickets",
+      "Meals and festival expenses"
+    ]
+  },
+  "ja": {
+    "titulo": "アーリーさくら河津：東京から2月の桜へ",
+    "descripcion": "濃いピンクの河津桜は東京より数週間早く咲きます。特急踊り子で日帰りし、川沿いを歩き、まつりのグルメを味わい、原木を見に行きます。<br><br><strong>旅程：</strong><br>08:00 · 特急踊り子で東京を出発<br>午前 · 河津川沿いの散策<br>昼 · まつりのグルメ<br>午後 · 原木と自由時間<br>19:30 · 東京着（予定）<br><br><strong>ご案内：</strong><br>まつりは2027年2月6日〜3月7日の予定です。列車の接続と座席はご予約時に確認します。",
+    "puntoEncuentro": "東京駅。詳しい場所はご予約時にご案内します",
+    "incluye": [
+      "同行ガイド（任意）：ガイドあり・なしを選べます"
+    ],
+    "noIncluye": [
+      "特急踊り子の乗車券",
+      "食事・まつりでの費用"
+    ]
+  }
+}
