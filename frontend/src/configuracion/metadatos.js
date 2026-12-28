@@ -53,6 +53,11 @@ export const METADATOS = {
     en: { titulo: `About us | ${MARCA}`, descripcion: 'Meet the ArigaTours team and our guides, who live in Japan.' },
     ja: { titulo: `私たちについて | ${MARCA}`, descripcion: '日本在住のArigaToursチームとガイドをご紹介します。' },
   },
+  '/preguntas-frecuentes': {
+    es: { titulo: `Preguntas frecuentes | ${MARCA}`, descripcion: 'Cómo reservar, idiomas, qué incluye el precio, tours a medida, transporte privado, sakura y agencias: respuestas sobre los tours de ArigaTours en Japón.' },
+    en: { titulo: `FAQ | ${MARCA}`, descripcion: 'How to book, languages, what the price includes, custom tours, private transport, sakura season and agencies: answers about ArigaTours tours in Japan.' },
+    ja: { titulo: `よくある質問 | ${MARCA}`, descripcion: '予約方法、言語、料金に含まれるもの、オーダーメイド、専用車、桜シーズン、旅行会社について。ArigaToursのツアーに関するご質問にお答えします。' },
+  },
   '/contacto': {
     es: { titulo: `Contacto | ${MARCA}`, descripcion: 'Escríbenos por WhatsApp o correo para planear tu tour en Japón.' },
     en: { titulo: `Contact | ${MARCA}`, descripcion: 'Message us on WhatsApp or by email to plan your tour in Japan.' },

@@ -14,6 +14,7 @@
 import { DOMINIO, WHATSAPP, escapar, urlAbsoluta } from './paginaArticulo.js';
 import { METADATOS } from '../../frontend/src/configuracion/metadatos.js';
 import { TEXTOS as TEXTOS_WEB, PARRAFOS_QUIENES_SOMOS } from '../../frontend/src/traducciones/textos.js';
+import { PARTNERS } from '../../frontend/src/datos/partners.js';
 
 export const IDIOMAS_TOUR = ['es', 'en', 'ja'];
 
@@ -251,6 +252,7 @@ export function partesListado(ruta, tours = []) {
   const elegidos = filtro ? tours.filter(filtro) : [];
 
   const datos = [];
+  const extra = contenidoPaginaFija(ruta, datos);
   if (elegidos.length) {
     datos.push({
       '@context': 'https://schema.org',
@@ -281,10 +283,66 @@ export function partesListado(ruta, tours = []) {
         ? ` — ${escapar([tour.ciudad, tour.duracion, tour.precio].filter(Boolean).join(' · '))}`
         : ''
     }</li>`).join('')}
-  </ul>` : ''}
+  </ul>` : ''}${extra}
 </section>`;
 
   return { idioma: 'es', titulo: escapar(titulo), descripcion: escapar(meta.descripcion), head, contenido };
+}
+
+/**
+ * Texto propio de algunas paginas fijas, el mismo que pinta React, para que
+ * Google y los buscadores con IA lo lean sin ejecutar JavaScript. Añade a
+ * `datos` sus datos estructurados.
+ *   /quienes-somos        → el relato de PaginaQuienesSomos.jsx + AboutPage
+ *   /preguntas-frecuentes → todas las preguntas + FAQPage
+ */
+function contenidoPaginaFija(ruta, datos) {
+  const t = TEXTOS_WEB.es;
+  const sinEnfasis = (texto = '') => String(texto).replace(/\*/g, '');
+
+  if (ruta === '/quienes-somos') {
+    const p = PARRAFOS_QUIENES_SOMOS.es || [];
+    datos.push({
+      '@context': 'https://schema.org',
+      '@type': 'AboutPage',
+      name: METADATOS[ruta].es.titulo,
+      url: `${DOMINIO}${ruta}`,
+      about: {
+        '@type': 'TravelAgency',
+        name: 'ArigaTours',
+        legalName: 'Arigatours Co., Ltd.',
+        url: `${DOMINIO}/`,
+        telephone: '+81-70-3860-6139',
+        knowsLanguage: ['es', 'en', 'pt', 'ja', 'zh'],
+      },
+    });
+    const parrafo = (texto) => (texto ? `\n  <p>${escapar(texto)}</p>` : '');
+    return `
+  ${t.quienesSubtitulo ? `<p>${escapar(t.quienesSubtitulo)}</p>` : ''}${parrafo(p[0])}${parrafo(p[1])}
+  <h2>${escapar(sinEnfasis(t.quienesSplitTitulo))}</h2>${parrafo(p[2])}${parrafo(p[3])}
+  <h2>${escapar(sinEnfasis(t.quienesComoTitulo))}</h2>${parrafo(p[4])}${parrafo(p[5])}${parrafo(p[6])}${parrafo(p[7])}
+  ${t.nosotrosIdiomas ? `<p>${escapar(t.nosotrosIdiomas)}</p>` : ''}
+  <p><a href="/preguntas-frecuentes">Preguntas frecuentes</a> · <a href="/contacto">Contacto</a></p>`;
+  }
+
+  if (ruta === '/preguntas-frecuentes') {
+    const preguntas = (t.preguntasFrecuentes || []).filter((p) => p?.pregunta && p?.respuesta);
+    if (!preguntas.length) return '';
+    datos.push({
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: preguntas.map((p) => ({
+        '@type': 'Question',
+        name: p.pregunta,
+        acceptedAnswer: { '@type': 'Answer', text: p.respuesta },
+      })),
+    });
+    return `
+  ${preguntas.map((p) => `<h2>${escapar(p.pregunta)}</h2>\n  <p>${escapar(p.respuesta)}</p>`).join('\n  ')}
+  <p><a href="https://wa.me/${WHATSAPP}">${escapar(textos('es').reservar)}</a></p>`;
+  }
+
+  return '';
 }
 
 /** sitemap de los tours: una entrada por idioma, con sus alternativas. */
@@ -340,18 +398,8 @@ export function partesPortada(tours = []) {
 
   const preguntas = (t.preguntasFrecuentes || []).filter((p) => p?.pregunta && p?.respuesta);
 
+  // El FAQPage va solo en /preguntas-frecuentes; aqui las primeras y el enlace.
   const datos = [];
-  if (preguntas.length) {
-    datos.push({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: preguntas.map((p) => ({
-        '@type': 'Question',
-        name: p.pregunta,
-        acceptedAnswer: { '@type': 'Answer', text: p.respuesta },
-      })),
-    });
-  }
 
   const alternas = [{ hreflang: 'es', href: `${DOMINIO}/` }, { hreflang: 'x-default', href: `${DOMINIO}/` }];
 
@@ -375,6 +423,7 @@ export function partesPortada(tours = []) {
     ['/experiencias', 'Experiencias'],
     ['/blogs', 'Blog'],
     ['/quienes-somos', 'Quiénes somos'],
+    ['/preguntas-frecuentes', 'Preguntas frecuentes'],
     ['/contacto', 'Contacto'],
   ];
 
@@ -397,8 +446,12 @@ export function partesPortada(tours = []) {
         : ''
     }</li>`).join('')}</ul>`).join('')}` : ''}
   ${t.nosotrosTexto ? `<h2>${escapar(sinEnfasis(t.nosotrosTitulo))}</h2><p>${escapar(t.nosotrosTexto)}</p>` : ''}
+  ${PARTNERS.length ? `<h2>${escapar(sinEnfasis(t.partnersTitulo || 'Partners'))}</h2>
+  <p>${escapar(t.partnersTexto || '')}</p>
+  <ul>${PARTNERS.map((p) => `<li><a href="${escapar(p.url)}">${escapar(p.nombre)}</a> — ${escapar(p.tipo.es)}</li>`).join('')}</ul>` : ''}
   ${preguntas.length ? `<h2>${escapar(t.preguntasEntradilla || 'Preguntas frecuentes')}</h2>
-  ${preguntas.map((p) => `<h3>${escapar(p.pregunta)}</h3><p>${escapar(p.respuesta)}</p>`).join('\n  ')}` : ''}
+  ${preguntas.slice(0, 5).map((p) => `<h3>${escapar(p.pregunta)}</h3><p>${escapar(p.respuesta)}</p>`).join('\n  ')}
+  <p><a href="/preguntas-frecuentes">${escapar(t.preguntasVerTodas || 'Ver todas las preguntas')}</a></p>` : ''}
   <nav><ul>${secciones.map(([ruta, nombre]) => `<li><a href="${ruta}">${escapar(nombre)}</a></li>`).join('')}</ul></nav>
   <p><a href="https://wa.me/${WHATSAPP}">${escapar(textos('es').reservar)}</a></p>
 </section>`;

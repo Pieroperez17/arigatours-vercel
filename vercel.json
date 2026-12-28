@@ -53,7 +53,7 @@
       "destination": "/api"
     },
     {
-      "source": "/:pagina(tours|tours-privados|free-walking-tours|experiencias|blogs|quienes-somos|contacto)",
+      "source": "/:pagina(tours|tours-privados|free-walking-tours|experiencias|blogs|quienes-somos|preguntas-frecuentes|contacto)",
       "destination": "/api"
     },
     {

@@ -16,6 +16,7 @@ import PaginaTours from './paginas/PaginaTours.jsx';
 import PaginaTour from './paginas/PaginaTour.jsx';
 import PaginaBlogs from './paginas/PaginaBlogs.jsx';
 import PaginaQuienesSomos from './paginas/PaginaQuienesSomos.jsx';
+import PaginaPreguntas from './paginas/PaginaPreguntas.jsx';
 import PaginaContacto from './paginas/PaginaContacto.jsx';
 import PaginaContactoSocio from './paginas/PaginaContactoSocio.jsx';
 import PaginaPanel from './paginas/PaginaPanel.jsx';
@@ -40,6 +41,7 @@ export default function App() {
 
         <Route path="/blogs" element={<PaginaBlogs />} />
         <Route path="/quienes-somos" element={<PaginaQuienesSomos />} />
+        <Route path="/preguntas-frecuentes" element={<PaginaPreguntas />} />
         <Route path="/contacto" element={<PaginaContacto />} />
 
         {/* Pagina de cada socio: es a donde lleva el QR de su tarjeta.
