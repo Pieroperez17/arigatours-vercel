@@ -40,14 +40,14 @@ export default function BarraNavegacion() {
 
   const enlaces = [
     { destino: '/', texto: t.navInicio, fin: true },
+    { destino: '/quienes-somos', texto: t.navQuienesSomos },
     { destino: '/tours', texto: t.navDestinos },
     { destino: '/tours-privados', texto: t.navToursPrivados },
     { destino: '/free-walking-tours', texto: t.navFreeTours },
     { destino: '/experiencias', texto: t.navExperiencias },
-    { destino: '/quienes-somos', texto: t.navQuienesSomos },
     { destino: '/blogs', texto: t.navBlogs },
-    { destino: '/preguntas-frecuentes', texto: t.navPreguntas },
     { destino: '/contacto', texto: t.navContacto },
+    { destino: '/preguntas-frecuentes', texto: t.navPreguntas },
   ];
 
   useEffect(() => {
