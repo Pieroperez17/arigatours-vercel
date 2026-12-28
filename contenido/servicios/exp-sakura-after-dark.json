@@ -1,0 +1,53 @@
+{
+  "tipo": "experiencia",
+  "ciudad": "kioto",
+  "categoria": "sakura",
+  "duracion": "1 hora",
+  "orden": 901,
+  "imagen": "/servicios-imagenes/sakura-after-dark.webp",
+  "es": {
+    "titulo": "Sakura After Dark: cerezos de noche y sesión de fotos",
+    "descripcion": "La noche de los cerezos iluminados en el castillo Nijō, a tu ritmo, y después una sesión de fotos profesional con las luces de Kioto. Pensada para parejas y viajeros que quieren llevarse la primavera de Kioto en fotos.<br><br><strong>Itinerario:</strong><br>18:00 · Llegada al castillo Nijō por tu cuenta<br>18:30 · Iluminación nocturna de los cerezos (si se celebra)<br>20:00 · Encuentro con el fotógrafo<br>21:00 · Fin<br><br><strong>Bueno saber:</strong><br>La sesión se hace fuera del castillo, en una ubicación autorizada. El plan de lluvia y la ubicación alternativa se confirman al reservar. Este servicio no incluye guía.",
+    "puntoEncuentro": "Cerca del castillo Nijō (Kioto); el punto exacto se confirma al reservar",
+    "incluye": [
+      "Fotógrafo profesional, sesión de 45 a 60 minutos",
+      "Fotos editadas en galería digital"
+    ],
+    "noIncluye": [
+      "Entrada a la iluminación del castillo",
+      "Cena",
+      "Transporte",
+      "Guía"
+    ]
+  },
+  "en": {
+    "titulo": "Sakura After Dark: night blossoms and a photo session",
+    "descripcion": "Nijō Castle's evening cherry blossom illumination at your own pace, followed by a professional photo session among Kyoto's city lights. Made for couples and travellers who want to take Kyoto's spring home in photos.<br><br><strong>Itinerary:</strong><br>18:00 · Arrive at Nijō Castle on your own<br>18:30 · Evening cherry blossom illumination (when held)<br>20:00 · Meet your photographer<br>21:00 · End<br><br><strong>Good to know:</strong><br>The session takes place outside the castle at an authorised location. Rain plan and backup location are confirmed when you book. No guide is included.",
+    "puntoEncuentro": "Near Nijō Castle (Kyoto); exact spot confirmed when you book",
+    "incluye": [
+      "Professional photographer, 45–60 minute session",
+      "Edited photos in a digital gallery"
+    ],
+    "noIncluye": [
+      "Illumination entry ticket",
+      "Dinner",
+      "Transport",
+      "Guide"
+    ]
+  },
+  "ja": {
+    "titulo": "桜アフターダーク：夜桜とフォトセッション",
+    "descripcion": "二条城の夜桜ライトアップを自由に楽しんだあと、京都の街の灯りの中でプロのカメラマンによる撮影。京都の春を写真で持ち帰りたいカップルや旅行者におすすめです。<br><br><strong>旅程：</strong><br>18:00 · 各自で二条城へ<br>18:30 · 夜桜ライトアップ（開催時）<br>20:00 · カメラマンと合流<br>21:00 · 終了<br><br><strong>ご案内：</strong><br>撮影は城外の許可された場所で行います。雨天時のプランと代替場所はご予約時にご案内します。ガイドは含まれません。",
+    "puntoEncuentro": "二条城周辺（京都）。詳しい場所はご予約時にご案内します",
+    "incluye": [
+      "プロカメラマンによる撮影（45〜60分）",
+      "編集済み写真のデジタルギャラリー"
+    ],
+    "noIncluye": [
+      "ライトアップ入場料",
+      "夕食",
+      "交通費",
+      "ガイド"
+    ]
+  }
+}

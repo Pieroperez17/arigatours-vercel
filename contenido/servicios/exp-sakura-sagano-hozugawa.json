@@ -1,0 +1,47 @@
+{
+  "tipo": "experiencia",
+  "ciudad": "kioto",
+  "categoria": "sakura",
+  "duracion": "8 horas",
+  "orden": 900,
+  "imagen": "/servicios-imagenes/sakura-sagano-hozugawa.webp",
+  "es": {
+    "titulo": "Sakura Railway & River: Sagano y río Hozu",
+    "descripcion": "Los cerezos de Kioto desde tres ángulos en un solo día: el tren panorámico de Sagano, el barco que baja por el río Hozu y un paseo cultural por Arashiyama, siempre con un guía de ArigaTours a tu lado.<br><br><strong>Itinerario:</strong><br>09:00 · Encuentro en la estación Torokko Saga<br>10:00 · Tren panorámico hacia Kameoka<br>10:45 · Traslado al embarcadero<br>11:30 · Descenso en barco por el río Hozu<br>14:00 · Almuerzo libre<br>15:00 · Recorrido cultural por Arashiyama<br>17:00 · Fin<br><br><strong>Bueno saber:</strong><br>También se puede contratar solo el guiado de la tarde por Arashiyama. Si el barco no navega por el estado del río, se cambia por tren JR y un recorrido a pie.",
+    "puntoEncuentro": "Estación Torokko Saga (Arashiyama, Kioto)",
+    "incluye": [
+      "Guía acompañante durante 8 horas"
+    ],
+    "noIncluye": [
+      "Billetes del tren panorámico y del barco",
+      "Traslados externos",
+      "Almuerzo"
+    ]
+  },
+  "en": {
+    "titulo": "Sakura Railway & River: Sagano and the Hozu River",
+    "descripcion": "Kyoto's cherry blossoms from three angles in one day: the Sagano scenic train, a boat ride down the Hozu River and a cultural walk through Arashiyama, with an ArigaTours guide by your side.<br><br><strong>Itinerary:</strong><br>09:00 · Meet at Torokko Saga Station<br>10:00 · Scenic train to Kameoka<br>10:45 · Transfer to the boat pier<br>11:30 · Boat ride down the Hozu River<br>14:00 · Lunch on your own<br>15:00 · Cultural walk through Arashiyama<br>17:00 · End<br><br><strong>Good to know:</strong><br>You can also book just the afternoon guided walk in Arashiyama. If the boat cannot run because of river conditions, we switch to the JR train and a walking route.",
+    "puntoEncuentro": "Torokko Saga Station (Arashiyama, Kyoto)",
+    "incluye": [
+      "Guide for 8 hours"
+    ],
+    "noIncluye": [
+      "Scenic train and boat tickets",
+      "Other transport",
+      "Lunch"
+    ]
+  },
+  "ja": {
+    "titulo": "桜レールウェイ＆リバー：嵯峨野と保津川",
+    "descripcion": "嵯峨野トロッコ列車、保津川下り、そして嵐山の文化散策。京都の桜を三つの視点から一日で楽しむ、ArigaToursのガイド同行プランです。<br><br><strong>旅程：</strong><br>09:00 · トロッコ嵯峨駅に集合<br>10:00 · トロッコ列車で亀岡へ<br>10:45 · 乗船場へ移動<br>11:30 · 保津川下り<br>14:00 · 昼食（各自）<br>15:00 · 嵐山の文化散策<br>17:00 · 解散<br><br><strong>ご案内：</strong><br>午後の嵐山ガイドのみのご利用も可能です。川の状況で舟が運航しない場合は、JRと徒歩のルートに変更します。",
+    "puntoEncuentro": "トロッコ嵯峨駅（京都・嵐山）",
+    "incluye": [
+      "ガイド同行（8時間）"
+    ],
+    "noIncluye": [
+      "トロッコ列車・保津川下りの乗車券",
+      "その他の交通費",
+      "昼食"
+    ]
+  }
+}

@@ -153,6 +153,16 @@ export const TEXTOS = {
 
     // ── Rediseno: secciones nuevas del inicio y de las paginas ──
     portadaEntradilla: 'Lugares ocultos · Experiencias locales',
+    // Temporada sakura (portada). Fuera de temporada se quita la seccion en PaginaInicio.jsx.
+    sakuraAviso: 'Sakura 2027 · Reservas abiertas',
+    sakuraEntradilla: 'Temporada de sakura · marzo y abril de 2027',
+    sakuraTitulo: 'La primavera de Japón, *en flor*',
+    sakuraTexto: 'En Kansai los cerezos suelen abrir a finales de marzo y llegan a su punto máximo a principios de abril. Hemos preparado experiencias propias para vivirlos con calma y con un guía local: en tren y en barco, de noche, en la montaña o entre geiko.',
+    sakuraGuia: 'Ver la guía Sakura 2027',
+    sakuraEnlace: '/sakura-2027/es/',
+    sakuraWhatsapp: 'Escríbenos «SAKURA»',
+    sakuraMensaje: 'Hola ArigaTours, SAKURA. Me gustaría información sobre la temporada de cerezos 2027.',
+    sakuraVer: 'Ver la experiencia',
     portadaTexto: 'Tours privados con guías locales que te explican Japón en tu idioma. Tú eliges el ritmo; nosotros, los rincones.',
     reservar: 'Reservar',
     reservarWhatsapp: 'Reservar por WhatsApp',
@@ -413,6 +423,15 @@ export const TEXTOS = {
 
     // ── Rediseno: secciones nuevas del inicio y de las paginas ──
     portadaEntradilla: 'Hidden places · Local experiences',
+    sakuraAviso: 'Sakura 2027 · Now booking',
+    sakuraEntradilla: 'Cherry blossom season · March & April 2027',
+    sakuraTitulo: "Japan's spring, *in bloom*",
+    sakuraTexto: 'In Kansai the cherry trees usually open in late March and peak in early April. We have created our own experiences to enjoy them calmly with a local guide: by train and by boat, at night, on the mountain or among the geiko.',
+    sakuraGuia: 'See the Sakura 2027 guide',
+    sakuraEnlace: '/sakura-2027/',
+    sakuraWhatsapp: 'Message us "SAKURA"',
+    sakuraMensaje: 'Hi ArigaTours, SAKURA. I would like information about the 2027 cherry blossom season.',
+    sakuraVer: 'See the experience',
     portadaTexto: 'Private tours with local guides who explain Japan in your language. You set the pace; we find the corners.',
     reservar: 'Book',
     reservarWhatsapp: 'Book on WhatsApp',
@@ -672,6 +691,15 @@ export const TEXTOS = {
 
     // ── Rediseno: secciones nuevas del inicio y de las paginas ──
     portadaEntradilla: '隠れた名所・ローカル体験',
+    sakuraAviso: '桜2027・予約受付中',
+    sakuraEntradilla: '桜シーズン・2027年3月〜4月',
+    sakuraTitulo: '*花咲く*日本の春',
+    sakuraTexto: '関西の桜は例年3月下旬に開花し、4月上旬に見頃を迎えます。列車と舟で、夜桜で、山で、そして芸妓の街で。地元ガイドとゆったり楽しむ、ArigaToursオリジナルの体験をご用意しました。',
+    sakuraGuia: '桜2027ガイドを見る',
+    sakuraEnlace: '/sakura-2027/',
+    sakuraWhatsapp: '「SAKURA」とメッセージ',
+    sakuraMensaje: 'こんにちは、ArigaTours。SAKURA。2027年の桜シーズンについて教えてください。',
+    sakuraVer: '体験を見る',
     portadaTexto: 'あなたの言語で日本を案内する、地元ガイドのプライベートツアー。ペースはあなたが、特別な場所は私たちが。',
     reservar: '予約',
     reservarWhatsapp: 'WhatsAppで予約',
