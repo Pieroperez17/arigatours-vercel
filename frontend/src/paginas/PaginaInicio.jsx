@@ -18,6 +18,7 @@ import MapaRuta from '../componentes/MapaRuta.jsx';
 import BloqueNosotros from '../componentes/BloqueNosotros.jsx';
 import PreguntasFrecuentes from '../componentes/PreguntasFrecuentes.jsx';
 import SeccionResenas from '../componentes/SeccionResenas.jsx';
+import SeccionPartners from '../componentes/SeccionPartners.jsx';
 import LlamadaFinal from '../componentes/LlamadaFinal.jsx';
 import ConEnfasis from '../componentes/ConEnfasis.jsx';
 import Contador from '../componentes/Contador.jsx';
@@ -167,6 +168,7 @@ export default function PaginaInicio() {
       <Principios />
       <Recorrido />
       <SeccionResenas resenas={RESENAS} />
+      <SeccionPartners />
       <SeccionDiario />
       <PreguntasFrecuentes />
       <LlamadaFinal />

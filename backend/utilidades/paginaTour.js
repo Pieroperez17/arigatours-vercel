@@ -14,6 +14,7 @@
 import { DOMINIO, WHATSAPP, escapar, urlAbsoluta } from './paginaArticulo.js';
 import { METADATOS } from '../../frontend/src/configuracion/metadatos.js';
 import { TEXTOS as TEXTOS_WEB, PARRAFOS_QUIENES_SOMOS } from '../../frontend/src/traducciones/textos.js';
+import { PARTNERS } from '../../frontend/src/datos/partners.js';
 
 export const IDIOMAS_TOUR = ['es', 'en', 'ja'];
 
@@ -397,6 +398,9 @@ export function partesPortada(tours = []) {
         : ''
     }</li>`).join('')}</ul>`).join('')}` : ''}
   ${t.nosotrosTexto ? `<h2>${escapar(sinEnfasis(t.nosotrosTitulo))}</h2><p>${escapar(t.nosotrosTexto)}</p>` : ''}
+  ${PARTNERS.length ? `<h2>${escapar(sinEnfasis(t.partnersTitulo || 'Partners'))}</h2>
+  <p>${escapar(t.partnersTexto || '')}</p>
+  <ul>${PARTNERS.map((p) => `<li><a href="${escapar(p.url)}">${escapar(p.nombre)}</a> — ${escapar(p.tipo.es)}</li>`).join('')}</ul>` : ''}
   ${preguntas.length ? `<h2>${escapar(t.preguntasEntradilla || 'Preguntas frecuentes')}</h2>
   ${preguntas.map((p) => `<h3>${escapar(p.pregunta)}</h3><p>${escapar(p.respuesta)}</p>`).join('\n  ')}` : ''}
   <nav><ul>${secciones.map(([ruta, nombre]) => `<li><a href="${ruta}">${escapar(nombre)}</a></li>`).join('')}</ul></nav>

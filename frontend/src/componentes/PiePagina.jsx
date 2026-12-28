@@ -55,6 +55,7 @@ export default function PiePagina() {
           <Link to="/">{t.navInicio}</Link>
           <Link to="/quienes-somos">{t.navQuienesSomos}</Link>
           <Link to="/blogs">{t.navBlogs}</Link>
+          <a href="/#preguntas-frecuentes">{t.navPreguntas}</a>
           <Link to="/contacto">{t.navContacto}</Link>
         </div>
 
