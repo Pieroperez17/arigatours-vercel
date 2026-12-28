@@ -170,7 +170,7 @@ export default function PaginaInicio() {
       <SeccionResenas resenas={RESENAS} />
       <SeccionPartners />
       <SeccionDiario />
-      <PreguntasFrecuentes />
+      <PreguntasFrecuentes limite={5} />
       <LlamadaFinal />
     </>
   );

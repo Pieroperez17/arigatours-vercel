@@ -3739,6 +3739,8 @@ a.articulo-tarjeta { text-decoration: none; }
 .pregunta[open] summary::after { transform: translateY(-50%) rotate(45deg); }
 .pregunta summary:hover { color: var(--rojo); }
 .pregunta p { margin: 0 0 22px; line-height: 1.7; color: var(--texto); max-width: 640px; }
+.pregunta-titulo { display: inline; margin: 0; font: inherit; color: inherit; letter-spacing: inherit; }
+.preguntas-mas { margin-top: 32px; }
 @media (prefers-reduced-motion: reduce) { .pregunta summary::after { transition: none; } }
 
 /* Partners B2B ("Confian en nosotros"), como la destacada de Instagram */
