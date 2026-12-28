@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "npm run build && node backend/scripts/sincronizarBlog.js",
+  "buildCommand": "npm run build && node backend/scripts/sincronizarBlog.js && node backend/scripts/sincronizarServicios.js",
   "outputDirectory": "frontend/dist",
   "functions": {
     "api/index.js": {

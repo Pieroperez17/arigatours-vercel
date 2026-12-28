@@ -1,0 +1,47 @@
+{
+  "tipo": "experiencia",
+  "ciudad": "kioto",
+  "categoria": "sakura",
+  "duracion": "3 horas",
+  "orden": 903,
+  "imagen": "/servicios-imagenes/sakura-miyako-odori-gion.webp",
+  "es": {
+    "titulo": "Miyako Odori y Gion: la danza de primavera de las geiko",
+    "descripcion": "Un recorrido con guía por Gion: la historia de las geiko y las maiko, sus tradiciones y el canal de Shirakawa. Después, a tu ritmo, la danza de primavera de las geiko en el Miyako Odori.<br><br><strong>Itinerario:</strong><br>10:30–13:30 · Recorrido guiado por Gion y Shirakawa (ejemplo, se ajusta a tu sesión)<br>13:30 · Fin del guiado<br>14:30 · Espectáculo Miyako Odori en el teatro Gion Kobu Kaburenjo, por tu cuenta<br><br><strong>Bueno saber:</strong><br>Primero el paseo guiado y después el espectáculo, que se hace de forma independiente. El Miyako Odori se celebra en abril y el horario depende de la sesión y de las entradas. No incluye encuentro con geishas ni ceremonia del té.",
+    "puntoEncuentro": "Gion (Kioto); el punto exacto se confirma al reservar",
+    "incluye": [
+      "Guía durante 3 horas por Gion y Shirakawa"
+    ],
+    "noIncluye": [
+      "Entradas del Miyako Odori",
+      "Almuerzo",
+      "Encuentro con geishas o ceremonia del té"
+    ]
+  },
+  "en": {
+    "titulo": "Miyako Odori and Gion: the geiko spring dance",
+    "descripcion": "A guided walk through Gion: the history of geiko and maiko, their traditions and the Shirakawa canal. Then, at your own pace, the geiko spring dance at Miyako Odori.<br><br><strong>Itinerary:</strong><br>10:30–13:30 · Guided walk through Gion and Shirakawa (example, timed to your show)<br>13:30 · Guided part ends<br>14:30 · Miyako Odori at the Gion Kobu Kaburenjo theatre, on your own<br><br><strong>Good to know:</strong><br>First the guided walk, then the show, which you attend independently. Miyako Odori is held in April and timing depends on your session and tickets. Meeting a geisha and tea ceremony are not included.",
+    "puntoEncuentro": "Gion (Kyoto); exact spot confirmed when you book",
+    "incluye": [
+      "Guide for 3 hours in Gion and Shirakawa"
+    ],
+    "noIncluye": [
+      "Miyako Odori tickets",
+      "Lunch",
+      "Geisha meeting or tea ceremony"
+    ]
+  },
+  "ja": {
+    "titulo": "都をどりと祇園：芸妓の春の舞",
+    "descripcion": "ガイドと祇園を散策。芸妓・舞妓の歴史としきたり、白川の街並みをご案内します。そのあとは、ご自身のペースで芸妓の春の舞「都をどり」を。<br><br><strong>旅程：</strong><br>10:30〜13:30 · 祇園・白川のガイド散策（例。公演時間に合わせて調整）<br>13:30 · ガイド終了<br>14:30 · 祇園甲部歌舞練場で都をどり鑑賞（各自）<br><br><strong>ご案内：</strong><br>ガイド散策のあとに、各自で公演をご覧いただきます。都をどりは4月開催で、時間は公演回とチケットによります。芸妓との交流やお茶会は含まれません。",
+    "puntoEncuentro": "祇園（京都）。詳しい場所はご予約時にご案内します",
+    "incluye": [
+      "祇園・白川のガイド（3時間）"
+    ],
+    "noIncluye": [
+      "都をどりのチケット",
+      "昼食",
+      "芸妓との交流・お茶会"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "tipo": "experiencia",
+  "ciudad": "kioto",
+  "categoria": "sakura",
+  "duracion": "5 horas",
+  "orden": 904,
+  "imagen": "/servicios-imagenes/sakura-haradani-kioto.webp",
+  "es": {
+    "titulo": "Haradani Secret Garden: cerezos tardíos del noroeste de Kioto",
+    "descripcion": "Una mañana de cerezos en el noroeste de Kioto: el Pabellón Dorado (Kinkaku-ji), el jardín Haradani-en, conocido por sus cerezos llorones y su floración tardía, y el templo Ninna-ji, con sus cerezos Omuro.<br><br><strong>Itinerario:</strong><br>09:00 · Encuentro con el guía<br>09:30 · Kinkaku-ji<br>10:30 · Taxi a Haradani-en<br>10:45 · Jardín Haradani-en<br>12:15 · Traslado a Ninna-ji<br>12:30 · Templo Ninna-ji<br>14:00 · Fin del recorrido<br><br><strong>Bueno saber:</strong><br>Antes de reservar confirmamos la apertura de Haradani-en, la accesibilidad y el estado de la floración. No garantizamos la floración.",
+    "puntoEncuentro": "Kinkaku-ji (Kioto); el punto exacto se confirma al reservar",
+    "incluye": [
+      "Guía durante 5 horas por Kinkaku-ji, Haradani-en y Ninna-ji"
+    ],
+    "noIncluye": [
+      "Entradas",
+      "Taxi y traslados"
+    ]
+  },
+  "en": {
+    "titulo": "Haradani Secret Garden: late cherry blossoms in northwest Kyoto",
+    "descripcion": "A morning of cherry blossoms in northwest Kyoto: the Golden Pavilion (Kinkaku-ji), Haradani-en garden, known for its weeping cherries and late bloom, and Ninna-ji temple with its Omuro cherries.<br><br><strong>Itinerary:</strong><br>09:00 · Meet your guide<br>09:30 · Kinkaku-ji<br>10:30 · Taxi to Haradani-en<br>10:45 · Haradani-en garden<br>12:15 · Transfer to Ninna-ji<br>12:30 · Ninna-ji temple<br>14:00 · End<br><br><strong>Good to know:</strong><br>Before booking we confirm Haradani-en's opening, accessibility and the state of the bloom. Blossoms are not guaranteed.",
+    "puntoEncuentro": "Kinkaku-ji (Kyoto); exact spot confirmed when you book",
+    "incluye": [
+      "Guide for 5 hours at Kinkaku-ji, Haradani-en and Ninna-ji"
+    ],
+    "noIncluye": [
+      "Entrance tickets",
+      "Taxis and transfers"
+    ]
+  },
+  "ja": {
+    "titulo": "原谷シークレットガーデン：京都北西部の遅咲きの桜",
+    "descripcion": "京都北西部で過ごす桜の朝。金閣寺、しだれ桜と遅咲きで知られる原谷苑、そして御室桜の仁和寺を巡ります。<br><br><strong>旅程：</strong><br>09:00 · ガイドと合流<br>09:30 · 金閣寺<br>10:30 · タクシーで原谷苑へ<br>10:45 · 原谷苑<br>12:15 · 仁和寺へ移動<br>12:30 · 仁和寺<br>14:00 · 終了<br><br><strong>ご案内：</strong><br>ご予約前に、原谷苑の開園状況、アクセス、開花状況を確認します。開花は保証できません。",
+    "puntoEncuentro": "金閣寺（京都）。詳しい場所はご予約時にご案内します",
+    "incluye": [
+      "金閣寺・原谷苑・仁和寺のガイド（5時間）"
+    ],
+    "noIncluye": [
+      "拝観料",
+      "タクシー・移動費"
+    ]
+  }
+}

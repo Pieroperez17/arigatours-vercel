@@ -12,6 +12,7 @@ import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
 
 import PortadaCine from '../componentes/PortadaCine.jsx';
+import TemporadaSakura from '../componentes/TemporadaSakura.jsx';
 import IndiceCiudades from '../componentes/IndiceCiudades.jsx';
 import MapaRuta from '../componentes/MapaRuta.jsx';
 import BloqueNosotros from '../componentes/BloqueNosotros.jsx';
@@ -94,6 +95,9 @@ export default function PaginaInicio() {
   return (
     <>
       <PortadaCine />
+
+      {/* Temporada sakura 2027: quitar esta linea cuando acabe la temporada. */}
+      <TemporadaSakura tours={recibidos} />
 
       <section className="manifiesto">
         <span className="sello sello-pequeno" aria-hidden="true">旅</span>

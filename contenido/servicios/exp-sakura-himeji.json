@@ -1,0 +1,47 @@
+{
+  "tipo": "experiencia",
+  "ciudad": "himeji",
+  "categoria": "sakura",
+  "duracion": "3 horas",
+  "orden": 907,
+  "imagen": "/servicios-imagenes/sakura-castillo-himeji.webp",
+  "es": {
+    "titulo": "Sakura Castle Experience: el castillo de Himeji y el jardín Koko-en",
+    "descripcion": "El castillo de Himeji, Patrimonio de la Humanidad, rodeado de cerezos, y el jardín Koko-en a su lado. Una tarde con guía y, si se celebra, la iluminación nocturna por tu cuenta.<br><br><strong>Itinerario:</strong><br>14:00 · Castillo de Himeji<br>15:30 · Jardín Koko-en<br>17:00 · Fin del guiado<br>18:00 · Cena libre<br>19:00 · Iluminación por tu cuenta, si se celebra<br><br><strong>Bueno saber:</strong><br>Antes de cada reserva confirmamos la última entrada, los eventos y las obras de conservación previstas en 2027. No garantizamos vistas sin obstáculos.",
+    "puntoEncuentro": "Castillo de Himeji; el punto exacto se confirma al reservar",
+    "incluye": [
+      "Guía durante 3 horas"
+    ],
+    "noIncluye": [
+      "Entradas",
+      "Cena",
+      "Iluminación nocturna"
+    ]
+  },
+  "en": {
+    "titulo": "Sakura Castle Experience: Himeji Castle and Koko-en Garden",
+    "descripcion": "Himeji Castle, a UNESCO World Heritage Site, surrounded by cherry trees, and Koko-en garden next to it. A guided afternoon and, when held, the evening illumination on your own.<br><br><strong>Itinerary:</strong><br>14:00 · Himeji Castle<br>15:30 · Koko-en garden<br>17:00 · Guided part ends<br>18:00 · Dinner on your own<br>19:00 · Evening illumination on your own, when held<br><br><strong>Good to know:</strong><br>Before each booking we confirm last entry, events and any conservation work planned for 2027. Unobstructed views are not guaranteed.",
+    "puntoEncuentro": "Himeji Castle; exact spot confirmed when you book",
+    "incluye": [
+      "Guide for 3 hours"
+    ],
+    "noIncluye": [
+      "Entrance tickets",
+      "Dinner",
+      "Evening illumination"
+    ]
+  },
+  "ja": {
+    "titulo": "桜キャッスル体験：姫路城と好古園",
+    "descripcion": "桜に囲まれた世界遺産・姫路城と、隣の好古園。午後はガイドと巡り、夜はライトアップ（開催時）を各自でお楽しみください。<br><br><strong>旅程：</strong><br>14:00 · 姫路城<br>15:30 · 好古園<br>17:00 · ガイド終了<br>18:00 · 夕食（各自）<br>19:00 · ライトアップ（開催時・各自）<br><br><strong>ご案内：</strong><br>ご予約ごとに、最終入城時間、イベント、2027年の保存修理の予定を確認します。視界を遮るものがないことは保証できません。",
+    "puntoEncuentro": "姫路城。詳しい場所はご予約時にご案内します",
+    "incluye": [
+      "ガイド（3時間）"
+    ],
+    "noIncluye": [
+      "入場料",
+      "夕食",
+      "夜間ライトアップ"
+    ]
+  }
+}

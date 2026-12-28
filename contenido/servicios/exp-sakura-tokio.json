@@ -1,0 +1,47 @@
+{
+  "tipo": "experiencia",
+  "ciudad": "tokio",
+  "categoria": "sakura",
+  "duracion": "5 horas",
+  "orden": 908,
+  "imagen": "/servicios-imagenes/sakura-tokio-chidorigafuchi.webp",
+  "es": {
+    "titulo": "Tokyo Sakura Experience: hanami en Tokio con guía local",
+    "descripcion": "Una mañana de hanami en Tokio con un guía local: los cerezos sobre el foso imperial de Chidorigafuchi, las zonas que mejor estén ese día y los dulces de primavera. Te contamos qué significa el hanami para los japoneses y adaptamos la ruta a cómo avanza la floración.<br><br><strong>Itinerario:</strong><br>09:00 · Encuentro con el guía<br>09:30 · Chidorigafuchi y alrededores<br>11:00 · Zonas de floración elegidas según la fecha<br>12:30 · Dulces y gastronomía de primavera<br>14:00 · Fin del recorrido<br><br><strong>Bueno saber:</strong><br>Combina bien, por la noche, con una cena en yakatabune, que se reserva por tu cuenta.",
+    "puntoEncuentro": "Chidorigafuchi (Tokio); el punto exacto se confirma al reservar",
+    "incluye": [
+      "Guía local durante 5 horas",
+      "Explicación cultural del hanami y ruta adaptada a la floración del día"
+    ],
+    "noIncluye": [
+      "Comidas y dulces",
+      "Entradas"
+    ]
+  },
+  "en": {
+    "titulo": "Tokyo Sakura Experience: hanami in Tokyo with a local guide",
+    "descripcion": "A morning of hanami in Tokyo with a local guide: the cherry trees over the Imperial moat at Chidorigafuchi, the spots that look best that day and spring sweets. We explain what hanami means to the Japanese and adapt the route to the bloom.<br><br><strong>Itinerary:</strong><br>09:00 · Meet your guide<br>09:30 · Chidorigafuchi and surroundings<br>11:00 · Blossom spots chosen for the day<br>12:30 · Spring sweets and food<br>14:00 · End<br><br><strong>Good to know:</strong><br>Pairs well with an evening dinner cruise on a yakatabune, booked on your own.",
+    "puntoEncuentro": "Chidorigafuchi (Tokyo); exact spot confirmed when you book",
+    "incluye": [
+      "Local guide for 5 hours",
+      "Cultural insight into hanami and a route adapted to the day's bloom"
+    ],
+    "noIncluye": [
+      "Meals and sweets",
+      "Entrance tickets"
+    ]
+  },
+  "ja": {
+    "titulo": "東京さくら体験：地元ガイドと東京でお花見",
+    "descripcion": "地元ガイドと東京でお花見の朝。千鳥ヶ淵の皇居のお堀に咲く桜、その日いちばんの見頃スポット、春の和菓子を楽しみます。お花見の意味をご紹介し、開花状況に合わせてルートを調整します。<br><br><strong>旅程：</strong><br>09:00 · ガイドと合流<br>09:30 · 千鳥ヶ淵とその周辺<br>11:00 · 当日の見頃スポット<br>12:30 · 春のお菓子とグルメ<br>14:00 · 終了<br><br><strong>ご案内：</strong><br>夜は屋形船のディナー（各自でご予約）との組み合わせがおすすめです。",
+    "puntoEncuentro": "千鳥ヶ淵（東京）。詳しい場所はご予約時にご案内します",
+    "incluye": [
+      "地元ガイド（5時間）",
+      "お花見の文化解説と当日の開花に合わせたルート"
+    ],
+    "noIncluye": [
+      "食事・お菓子",
+      "入場料"
+    ]
+  }
+}

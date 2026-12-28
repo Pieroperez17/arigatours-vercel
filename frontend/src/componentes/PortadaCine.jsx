@@ -58,6 +58,12 @@ export default function PortadaCine() {
       <p className="cine-vertical" aria-hidden="true">日本を、あなたの言葉で。</p>
 
       <div className="cine-texto">
+        {/* Aviso de temporada: se quita junto con <TemporadaSakura /> al acabar. */}
+        <a className="cine-temporada" href={t.sakuraEnlace}>
+          <span className="cine-temporada-flor" aria-hidden="true">桜</span>
+          {t.sakuraAviso}
+          <span aria-hidden="true">→</span>
+        </a>
         <div className="entradilla entradilla-clara">{t.portadaEntradilla}</div>
         <h1 className="cine-titulo"><TituloPorLineas texto={t.heroTitulo} /></h1>
         <p className="cine-entrada">{t.portadaTexto}</p>

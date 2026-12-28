@@ -335,6 +335,9 @@ export function partesPortada(tours = []) {
     porCiudad.get(nombre).push(tour);
   }
 
+  // Temporada sakura: las experiencias "exp-sakura-..." (ver TemporadaSakura.jsx).
+  const sakura = tours.filter((tour) => tour.id?.startsWith('exp-sakura-'));
+
   const preguntas = (t.preguntasFrecuentes || []).filter((p) => p?.pregunta && p?.respuesta);
 
   const datos = [];
@@ -380,6 +383,12 @@ export function partesPortada(tours = []) {
   <h1>${escapar(meta.titulo.replace(/^ArigaTours\s*—\s*/, ''))}</h1>
   <p>${escapar(meta.descripcion)}</p>
   ${parrafos[0] ? `<p>${escapar(parrafos[0])}</p>` : ''}
+  ${t.sakuraTitulo ? `<h2>${escapar(sinEnfasis(t.sakuraTitulo))}</h2>
+  <p>${escapar(t.sakuraEntradilla || '')}. ${escapar(t.sakuraTexto || '')}</p>${sakura.length ? `
+  <ul>${sakura.map((tour) => `<li><a href="${rutaTour(tour.id)}">${escapar(tour.titulo)}</a>${
+      tour.duracion ? ` — ${escapar(tour.duracion)}` : ''
+    }</li>`).join('')}</ul>` : ''}
+  <p><a href="${escapar(t.sakuraEnlace || '/sakura-2027/es/')}">${escapar(t.sakuraGuia || 'Sakura 2027')}</a></p>` : ''}
   ${porCiudad.size ? `<h2>Tours por ciudad</h2>${[...porCiudad].map(([ciudad, lista]) => `
   <h3>${escapar(ciudad)}</h3>
   <ul>${lista.map((tour) => `<li><a href="${rutaTour(tour.id)}">${escapar(tour.titulo)}</a>${

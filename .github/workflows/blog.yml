@@ -1,6 +1,6 @@
-# Comprobacion de los pull requests de articulos del blog.
+# Comprobacion de los pull requests de contenido (blog y servicios).
 #
-#  · Valida todos los archivos de contenido/blog/ (formato y HTML permitido).
+#  · Valida todos los archivos de contenido/blog/ y contenido/servicios/.
 #  · Si la rama se llama blog/..., exige que el PR solo toque contenido:
 #    contenido/blog/ y frontend/public/blog-imagenes/. Asi un PR de un
 #    articulo nunca puede llevar cambios de diseno o de funciones.
@@ -40,7 +40,20 @@ jobs:
             exit 1
           fi
 
-      - name: Validar articulos
+      - name: Solo contenido en ramas servicios/
+        if: startsWith(github.head_ref, 'servicios/')
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          fuera=$(git diff --name-only "$BASE"...HEAD | grep -vE '^(contenido/servicios/|frontend/public/servicios-imagenes/)' || true)
+          if [ -n "$fuera" ]; then
+            echo "Este PR de servicios toca archivos que no son contenido:"
+            echo "$fuera"
+            exit 1
+          fi
+
+      - name: Validar articulos y servicios
         run: |
           npm ci --omit=dev --ignore-scripts
           node backend/scripts/sincronizarBlog.js
+          node backend/scripts/sincronizarServicios.js

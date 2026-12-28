@@ -54,7 +54,8 @@ export default function PaginaTours({ variante = 'todos' }) {
     [recibidos, variante]
   );
 
-  const [tematicaFiltro, setTematicaFiltro] = useState('todas');
+  // ?tematica=... llega desde la portada (seccion de temporada sakura).
+  const [tematicaFiltro, setTematicaFiltro] = useState(() => parametros.get('tematica') || 'todas');
   const [tourElegido, setTourElegido] = useState(null);
 
   const ciudadFiltro = parametros.get('ciudad') || 'todas';
