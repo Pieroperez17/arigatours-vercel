@@ -46,6 +46,7 @@ export default function BarraNavegacion() {
     { destino: '/experiencias', texto: t.navExperiencias },
     { destino: '/quienes-somos', texto: t.navQuienesSomos },
     { destino: '/blogs', texto: t.navBlogs },
+    { destino: '/preguntas-frecuentes', texto: t.navPreguntas },
     { destino: '/contacto', texto: t.navContacto },
   ];
 
